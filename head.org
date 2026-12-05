@@ -1,0 +1,59 @@
+#+TITLE: 不正经拳论
+#+SUBTITLE: 内家拳研习心得
+#+AUTHOR: 风茂
+#+DATE: 2026 年 10 月修订版
+#+LANGUAGE: zh-CN
+
+# 指定导出为 LaTeX book 文档类
+#+LATEX_CLASS: ctexbook
+
+# 禁用默认的标题页和目录（手写控制位置）
+#+OPTIONS: toc:nil title:nil H:5 num:5
+
+
+#+LATEX_HEADER: \usepackage{xcolor}
+#+LATEX_HEADER: \usepackage{emptypage}
+#+LATEX_HEADER: \setCJKmainfont{Source Han Serif SC}
+#+LATEX_HEADER: \setCJKsansfont{Source Han Sans SC}
+
+# 显式字体命令也使用完整字库，避免继续调用默认的 Fandol 字体。
+#+LATEX_HEADER: \setCJKfamilyfont{zhsong}{Source Han Serif SC}
+#+LATEX_HEADER: \setCJKfamilyfont{zhhei}{Source Han Sans SC}
+#+LATEX_HEADER: \setCJKfamilyfont{zhfs}[BoldFont={LXGW WenKai Medium}]{LXGW WenKai}
+#+LATEX_HEADER: \setCJKfamilyfont{zhkai}[BoldFont={LXGW WenKai Medium}]{LXGW WenKai}
+#+LATEX_HEADER: \renewenvironment{quote}{\list{}{\leftmargin=1em\rightmargin=1em\topsep=0.5\baselineskip\parsep=0.25\baselineskip}\item\relax\fangsong\color{black!85}}{\endlist}
+
+#+LATEX_HEADER: \hypersetup{hidelinks,bookmarksdepth=3}
+#+LATEX_HEADER: \AtBeginDocument{\hypersetup{pdftitle={不正经拳论：内家拳研习心得},pdfauthor={风茂},pdfsubject={孙氏内家拳研习心得}}}
+#+LATEX_HEADER: \usepackage{bookmark}
+#+LATEX_HEADER: \usepackage{needspace}
+#+LATEX_HEADER: \usepackage{caption}
+#+LATEX_HEADER: \captionsetup{font=small,labelfont=bf,labelsep=quad,skip=6pt}
+#+LATEX_HEADER: \raggedbottom
+#+LATEX_HEADER: \clubpenalty=10000
+#+LATEX_HEADER: \widowpenalty=10000
+#+LATEX_HEADER: \displaywidowpenalty=10000
+#+LATEX_HEADER: \setlength{\emergencystretch}{1em}
+#+LATEX_HEADER: \ctexset{section={beforeskip=1.2\baselineskip,afterskip=0.5\baselineskip},subsection={beforeskip=\baselineskip,afterskip=0.4\baselineskip}}
+
+# TOC
+#+LATEX_HEADER: \usepackage[titles]{tocloft}
+#+LATEX_HEADER: \renewcommand{\cftdot}{} 
+#+LATEX_HEADER: \cftsetpnumwidth{2.5em}
+#+LATEX_HEADER: \cftsetrmarg{3.5em}
+#+LATEX_HEADER: \renewcommand{\cftchapfont}{\bfseries\heiti\fontsize{12}{15}\selectfont}
+#+LATEX_HEADER: \setlength{\cftbeforechapskip}{12pt}
+
+#+LATEX_HEADER: \renewcommand{\cftsecfont}{\songti}
+#+LATEX_HEADER: \setlength{\cftsecindent}{1.2em}
+#+LATEX_HEADER: \setlength{\cftsecnumwidth}{2.8em}
+#+LATEX_HEADER: \setlength{\cftbeforesecskip}{3pt}
+#+LATEX_HEADER: \AtBeginDocument{\setcounter{tocdepth}{1}}
+
+#+LATEX_HEADER: \renewcommand{\cftsubsecfont}{\kaishu\small}
+#+LATEX_HEADER: \setlength{\cftsubsecindent}{4.5em}   % 小节的左缩进
+
+
+#+LATEX_HEADER: \usepackage{eso-pic}
+#+LATEX_HEADER: \newcommand{\ReaderID}{不正经拳社}
+

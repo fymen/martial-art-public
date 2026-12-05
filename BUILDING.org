@@ -1,0 +1,24 @@
+#+TITLE: 构建与发布
+
+* 构建
+以 GNU/Linux 为当前支持环境。需要 GNU Make、Emacs/Org、XeLaTeX/ctex、Calibre（fontTools、Pillow）、Poppler、ImageMagick、fontconfig；安装思源宋体 SC、思源黑体 SC、霞鹜文楷（含 Medium），封面还用 TeX Gyre Pagella。
+
+从仓库根目录运行 =make pdf=、=make epub=、=make covers= 或 =make covers-flaps=。
+=make release= 生成手机/电脑版命名 PDF 与 EPUB。产物不入源码 Git。
+本次真实版本与验证见 VALIDATION.org；目前未提供依赖锁或跨平台可复现环境。
+Windows 应启用 Git 符号链接支持；不能创建 =chapters/img= 链接时，将 =content/img= 复制到 =chapters/img= 后再构建。
+
+* 字体
+EPUB 使用系统安装的 Source Han Serif SC Regular/Bold，经 fontTools 子集化，内部族名改为 Martial Book Serif，PostScript/CFF 名同步改写；Adobe 版权与保留名声明原样保留。嵌入字体仍为 OFL-1.1，不适用书稿或代码许可。
+字体实际来源版本、TTC 索引和 SHA-256 写入 EPUB 构建临时目录的 =font-sources.json=；包内 =font-license.html= 提供实际输入字体版权及完整 OFL。
+
+OFL FAQ 1.11–1.16 区分真正嵌入和随文档打包字体；本项目对 EPUB 内可直接取出的 OTF 按修改字体分发处理，采用更名并附许可的保守方案，不宣称所有 EPUB 子集都无条件必须更名。
+依据（2026-12-05 核对）：[[https://openfontlicense.org/ofl-faq/][OFL FAQ]]、[[https://openfontlicense.org/open-font-license-official-text/][OFL 原文]]、[[https://github.com/adobe-fonts/source-han-serif/tree/2.003][Source Han Serif 2.003]]。
+源仓库不分发系统字体和外部工具。完整运行时或依赖镜像需另外保留各组件许可。Calibre/Qt/PyQt 等不是本项目 Apache 授权的材料。
+
+* 发布
+首次公开为当前书稿和出版工具的新快照，只有一个新根提交，不携带原仓库历史、原 .git、私有报告、本机状态或凭据。原库、原远程及可见性不变。
+发布前复核逐文件 =LICENSE-SCOPE.csv=、=ASSETS.org=、引用路径和秘密扫描，执行构建并检查产物。对外分发 PDF/EPUB 时同时附上 LICENSE、LICENSE-SCOPE.csv、ASSETS.org 和 licenses 全部许可；记录源码 commit、构建环境及产物 SHA-256。用 =sha256sum= 为实际产物生成校验和，勿将源码验证当作成品验证。
+
+* 已延期的资料补充
+古书图版的具体版本、扫描出处，以及现代引文版次页码和部分影音链接，依作者要求后补。本次保留署名并明确第三方例外，不将其冒认为作者原创。新版引用信息应据实际使用版本补齐。

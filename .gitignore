@@ -1,0 +1,35 @@
+# Root book outputs and temporary build files.
+/*.pdf
+/*.epub
+/*.tex
+/*.aux
+/*.log
+/*.out
+/*.toc
+/*.lof
+/book-*.png
+/ebook-*.png
+/build/
+auto/
+
+# Editor and runtime state.
+*~
+__pycache__/
+*.pyc
+/.codex/
+/.aws/
+/.agent-shell/
+
+# SVG companions are rebuilt from tracked SVG originals.
+/content/img/*.pdf
+
+# Cover outputs; hand-written TeX and copy.json remain source files.
+/covers/**/*.pdf
+/covers/**/*.png
+/covers/**/*.jpg
+/covers/**/*.aux
+/covers/**/*.log
+/covers/**/*.out
+/covers/**/*.toc
+/covers/*/manifest.json
+/covers/book-publication-flaps-v1/*.tex

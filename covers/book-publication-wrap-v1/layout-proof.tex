@@ -1,0 +1,23 @@
+\documentclass[UTF8,fontset=none]{ctexbook}
+\usepackage[papersize={332.0mm,234mm},margin=0mm]{geometry}
+\usepackage{xcolor,graphicx,tikz,ragged2e}
+\usepackage[hidelinks]{hyperref}
+\setCJKmainfont{Source Han Serif SC}
+\definecolor{paper}{HTML}{F7F4ED}
+\definecolor{ink}{HTML}{303731}
+\definecolor{guide}{HTML}{77746D}
+\pagecolor{paper}\color{ink}\pagestyle{empty}
+\begin{document}\noindent
+\begin{tikzpicture}[remember picture,overlay,x=1mm,y=-1mm]
+\begin{scope}[shift={(current page.north west)}]
+\node[anchor=north west,inner sep=0pt] at (12,12) {\includegraphics[width=308.0mm]{covers/book-publication-wrap-v1/wraparound.pdf}};
+\node[anchor=center,inner sep=0pt,text=guide] at (86,6) {\fontsize{8}{11.6}\selectfont 封底};
+\node[anchor=center,inner sep=0pt,text=guide] at (166.0,6) {\fontsize{8}{11.6}\selectfont 书脊 12 mm（示意）};
+\node[anchor=center,inner sep=0pt,text=guide] at (246.0,6) {\fontsize{8}{11.6}\selectfont 正封面};
+\draw[guide,dashed,line width=.25pt] (160,12)--(160,222);
+\draw[guide,dashed,line width=.25pt] (172.0,12)--(172.0,222);
+\draw[guide,dashed,line width=.25pt] (106,189) rectangle (143,207);
+\node[anchor=center,inner sep=0pt,text=guide] at (124.5,198) {\fontsize{6}{8.7}\selectfont 条码及出版信息预留};
+\node[anchor=center,inner sep=0pt,text=guide] at (166.0,229) {\fontsize{7}{10.15}\selectfont A5 正封面与封底；书脊宽度暂作排版示意，定稿后按用纸、页数和装订方式确认。};
+\end{scope}\end{tikzpicture}\null
+\end{document}

@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-05",
+  "tool": "built-in image_gen.imagegen",
+  "references": [],
+  "notes": "Text-only generation. Old network images inspected for context but never supplied as references. No specific artist imitation requested. Model version and seed not exposed by tool. Output copied unchanged.",
+  "assets": [
+    {
+      "file": "content/img/typhoon-eye-ai.png",
+      "replaces": "content/img/typhoon-eye.png",
+      "prompt": "Use case: scientific-educational. Asset type: bitmap illustration for a Chinese martial arts book. Primary request: conceptual top-down illustration of a tropical cyclone over an entirely imaginary open ocean, spiral white cloud bands around a distinct calm central eye, useful to discuss relative central calm amid peripheral movement. Style: clean educational digital painting, muted blue and white, readable in grayscale. Composition: square, centered whole cyclone with space around its outer bands. No land, no geographical map, no real storm, no satellite photo claims, no arrows or text, no logos or watermark. Generate a completely new composition from this text alone; no input or reference images."
+    },
+    {
+      "file": "content/img/horse-body-ai.png",
+      "replaces": "content/img/horse2.jpg",
+      "prompt": "Use case: illustration-story. Asset type: book bitmap illustration explaining a martial arts metaphor. Primary request: a single healthy horse standing in side profile, with a substantial rounded muscular torso and naturally slender long lower legs, all four legs and natural small hooves clearly visible, believable equine anatomy. Neutral pale background with only a faint ground shadow. Style: restrained contemporary colored-pencil and watercolor educational illustration, muted chestnut brown, legible in grayscale. Composition: landscape, full horse, ample margins. No rider, no tack, no historical costume, no calligraphy, no text, no seal, no signature, no watermark. This is a conceptual body-proportion metaphor, not a zoological ranking of horse quality. Create wholly from text, no reference images, no imitation of any specific artist or existing painting."
+    },
+    {
+      "file": "content/img/horse-motion-ai.png",
+      "replaces": "content/img/horse3.jpg",
+      "prompt": "Use case: illustration-story. Asset type: bitmap book illustration for a martial arts metaphor about coordinating torso and limbs. Primary request: one lean athletic gray horse trotting freely in full side profile toward the right, natural four-legged equine anatomy and grounded convincing movement, torso and legs clearly readable. Style: contemporary graphite and muted watercolor educational sketch on pale warm paper, readable in grayscale. Composition: landscape full horse including ears tail and hooves, generous margins. No rider, no tack, no text, no calligraphy, no seals, no signature or watermark. Not an anatomical or veterinary claim. Create an entirely new composition from text alone, no reference image and no imitation of any named painter or historical artwork."
+    }
+  ]
+}

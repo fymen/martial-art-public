@@ -1,0 +1,46 @@
+#+include: head.org
+
+
+#+LATEX_CLASS_OPTIONS: [UTF8,oneside,openany]
+#+LATEX_HEADER: \usepackage[papersize={90mm,160mm},left=9mm,right=9mm,top=10mm,bottom=13mm,footskip=7mm]{geometry}
+#+LATEX_HEADER: \AtBeginDocument{\pagestyle{plain}}
+#+LATEX_HEADER: \AtBeginDocument{\setlength{\cftbeforechapskip}{8pt}\setlength{\cftbeforesecskip}{1pt}}
+#+LATEX_HEADER: \AtBeginDocument{\setcounter{tocdepth}{1}}
+
+
+#+BEGIN_EXPORT latex
+\begin{titlepage}
+    \newgeometry{margin=9mm}
+    \thispagestyle{empty}
+    \begin{center}
+    \vspace*{12mm}
+    {\songti\bfseries\fontsize{35}{40}\selectfont 不正经拳论\par}
+    \vspace{5mm}
+    {\songti\fontsize{10}{15}\selectfont 内家拳研习心得\par}
+    \vspace{13mm}
+    \includegraphics[width=29mm]{content/img/logo.png}\par
+    \vspace{13mm}
+    {\songti\fontsize{11}{16}\selectfont 风茂\quad 著\par}
+    \end{center}
+    \vfill
+    {\centering\songti\fontsize{10}{15}\selectfont 不正经拳社\quad 出品\par}
+    \vspace*{6mm}
+\end{titlepage}
+\restoregeometry
+#+END_EXPORT
+
+#+include: ./frontmatter.org
+
+# 插入标准文本目录
+#+LATEX: \tableofcontents
+
+#+LATEX: \clearpage
+
+#+LATEX: \mainmatter
+
+
+#+include: main.org
+
+#+include: backmatter.org
+
+

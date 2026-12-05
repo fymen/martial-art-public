@@ -1,0 +1,17 @@
+\documentclass[UTF8,fontset=none]{ctexbook}
+\usepackage[papersize={308.0mm,210mm},margin=0mm]{geometry}
+\usepackage{xcolor,graphicx,tikz,ragged2e}
+\usepackage[hidelinks]{hyperref}
+\setCJKmainfont{Source Han Serif SC}
+\definecolor{paper}{HTML}{F7F4ED}
+\definecolor{ink}{HTML}{303731}
+\definecolor{guide}{HTML}{77746D}
+\pagecolor{paper}\color{ink}\pagestyle{empty}
+\begin{document}\noindent
+\begin{tikzpicture}[remember picture,overlay,x=1mm,y=-1mm]
+\begin{scope}[shift={(current page.north west)}]
+\node[anchor=north west,inner sep=0pt] at (0,0) {\includegraphics[width=148mm]{covers/book-publication-wrap-v1/back-cover.pdf}};
+\node[anchor=north west,inner sep=0pt] at (148,0) {\includegraphics[width=12.0mm]{covers/book-publication-wrap-v1/spine.pdf}};
+\node[anchor=north west,inner sep=0pt] at (160.0,0) {\includegraphics[width=148mm]{covers/book-publication-wrap-v1/front-cover.pdf}};
+\end{scope}\end{tikzpicture}\null
+\end{document}

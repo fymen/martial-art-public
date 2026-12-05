@@ -1,0 +1,82 @@
+path,license_or_scope,notes
+.gitignore,Apache-2.0,Author-owned build/template/config code; third-party dependencies excluded
+ASSETS.org,CC-BY-NC-SA-4.0,Only author-owned content; third-party quotations excluded
+BUILDING.org,CC-BY-NC-SA-4.0,Only author-owned content; third-party quotations excluded
+CONTRIBUTING.org,CC-BY-NC-SA-4.0,Only author-owned content; third-party quotations excluded
+LICENSE,License scope notice,Per-file allocation; no choice of licenses
+LICENSE-SCOPE.csv,License scope notice,Per-file allocation; no choice of licenses
+Makefile,Apache-2.0,Author-owned build/template/config code; third-party dependencies excluded
+README.md,CC-BY-NC-SA-4.0,Only author-owned content; third-party quotations excluded
+VALIDATION.org,CC-BY-NC-SA-4.0,Only author-owned content; third-party quotations excluded
+backmatter.org,CC-BY-NC-SA-4.0,Only author-owned content; third-party quotations excluded
+book.org,Mixed by purpose,Layout code Apache-2.0; author-owned cover text CC-BY-NC-SA-4.0; third-party exceptions ASSETS.org
+chapters/01-xingyi.org,CC-BY-NC-SA-4.0,Only author-owned content; third-party quotations excluded
+chapters/02-neijing.org,CC-BY-NC-SA-4.0,Only author-owned content; third-party quotations excluded
+chapters/03-xinfa.org,CC-BY-NC-SA-4.0,Only author-owned content; third-party quotations excluded
+chapters/04-huxi.org,CC-BY-NC-SA-4.0,Only author-owned content; third-party quotations excluded
+chapters/05-jingjie.org,CC-BY-NC-SA-4.0,Only author-owned content; third-party quotations excluded
+chapters/06-zatan.org,CC-BY-NC-SA-4.0,Only author-owned content; third-party quotations excluded
+chapters/07-shijian.org,CC-BY-NC-SA-4.0,Only author-owned content; third-party quotations excluded
+chapters/img,Internal symbolic link,../content/img
+content/img/bengquan.jpg,Third-party/public-domain base; author annotations CC-BY-NC-SA-4.0,See individual ASSETS.org row; third-party/platform elements excluded
+content/img/bengquan1.jpg,Third-party/public-domain base; author annotations CC-BY-NC-SA-4.0,See individual ASSETS.org row; third-party/platform elements excluded
+content/img/caigangsi.jpg,CC-BY-NC-SA-4.0 to extent author holds rights,See individual ASSETS.org row; third-party/platform elements excluded
+content/img/daogu-jianjue.png,CC-BY-NC-SA-4.0 to extent author holds rights,See individual ASSETS.org row; third-party/platform elements excluded
+content/img/dieshi.jpg,CC-BY-NC-SA-4.0 to extent author holds rights,See individual ASSETS.org row; third-party/platform elements excluded
+content/img/guanjie.jpg,CC-BY-NC-SA-4.0 to extent author holds rights,See individual ASSETS.org row; third-party/platform elements excluded
+content/img/guanjie1.jpg,CC-BY-NC-SA-4.0 to extent author holds rights,See individual ASSETS.org row; third-party/platform elements excluded
+content/img/horse-body-ai.png,CC-BY-NC-SA-4.0 to extent author holds rights,See individual ASSETS.org row; third-party/platform elements excluded
+content/img/horse-motion-ai.png,CC-BY-NC-SA-4.0 to extent author holds rights,See individual ASSETS.org row; third-party/platform elements excluded
+content/img/id_douyin.jpg,CC-BY-NC-SA-4.0 to extent author holds rights,See individual ASSETS.org row; third-party/platform elements excluded
+content/img/id_wechat.jpg,CC-BY-NC-SA-4.0 to extent author holds rights,See individual ASSETS.org row; third-party/platform elements excluded
+content/img/logo.png,CC-BY-NC-SA-4.0 to extent author holds rights,See individual ASSETS.org row; third-party/platform elements excluded
+content/img/onion-true-self.png,CC-BY-NC-SA-4.0 to extent author holds rights,See individual ASSETS.org row; third-party/platform elements excluded
+content/img/phoenix-logo-refined.svg,CC-BY-NC-SA-4.0 to extent author holds rights,See individual ASSETS.org row; third-party/platform elements excluded
+content/img/qiang.jpg,CC-BY-NC-SA-4.0 to extent author holds rights,See individual ASSETS.org row; third-party/platform elements excluded
+content/img/sanhuajuding.jpg,CC-BY-NC-SA-4.0 to extent author holds rights,See individual ASSETS.org row; third-party/platform elements excluded
+content/img/santishi-old.jpg,Third-party/public-domain base; author annotations CC-BY-NC-SA-4.0,See individual ASSETS.org row; third-party/platform elements excluded
+content/img/santishi.jpg,Third-party/public-domain base; author annotations CC-BY-NC-SA-4.0,See individual ASSETS.org row; third-party/platform elements excluded
+content/img/screw-wood-stable-tip.png,CC-BY-NC-SA-4.0 to extent author holds rights,See individual ASSETS.org row; third-party/platform elements excluded
+content/img/shanzi-rotation.png,CC-BY-NC-SA-4.0 to extent author holds rights,See individual ASSETS.org row; third-party/platform elements excluded
+content/img/siding.png,Third-party/public-domain base; author annotations CC-BY-NC-SA-4.0,See individual ASSETS.org row; third-party/platform elements excluded
+content/img/sizhengbazhu.jpg,Third-party/public-domain base; author annotations CC-BY-NC-SA-4.0,See individual ASSETS.org row; third-party/platform elements excluded
+content/img/superficial-back-line-20261022.png,CC-BY-NC-SA-4.0 to extent author holds rights,See individual ASSETS.org row; third-party/platform elements excluded
+content/img/taiji.jpg,Third-party/public-domain base; author annotations CC-BY-NC-SA-4.0,See individual ASSETS.org row; third-party/platform elements excluded
+content/img/taiji_sixiang_final.jpg,Third-party/public-domain base; author annotations CC-BY-NC-SA-4.0,See individual ASSETS.org row; third-party/platform elements excluded
+content/img/taijibagua.png,CC-BY-NC-SA-4.0 to extent author holds rights,See individual ASSETS.org row; third-party/platform elements excluded
+content/img/taijibagua.svg,CC-BY-NC-SA-4.0 to extent author holds rights,See individual ASSETS.org row; third-party/platform elements excluded
+content/img/tishoushangshi.jpg,Third-party/public-domain base; author annotations CC-BY-NC-SA-4.0,See individual ASSETS.org row; third-party/platform elements excluded
+content/img/tuoluo.jpg,CC-BY-NC-SA-4.0 to extent author holds rights,See individual ASSETS.org row; third-party/platform elements excluded
+content/img/typhoon-eye-ai.png,CC-BY-NC-SA-4.0 to extent author holds rights,See individual ASSETS.org row; third-party/platform elements excluded
+content/img/wudao1.jpg,CC-BY-NC-SA-4.0 to extent author holds rights,See individual ASSETS.org row; third-party/platform elements excluded
+content/img/wuji.jpg,Third-party/public-domain base; author annotations CC-BY-NC-SA-4.0,See individual ASSETS.org row; third-party/platform elements excluded
+content/img/wuji_feet.png,CC-BY-NC-SA-4.0 to extent author holds rights,See individual ASSETS.org row; third-party/platform elements excluded
+content/img/wuji_feet.svg,CC-BY-NC-SA-4.0 to extent author holds rights,See individual ASSETS.org row; third-party/platform elements excluded
+covers/book-publication-flaps-v1/README.md,CC-BY-NC-SA-4.0,Only author-owned content; third-party quotations excluded
+covers/book-publication-flaps-v1/build.py,Apache-2.0,Author-owned build/template/config code; third-party dependencies excluded
+covers/book-publication-flaps-v1/copy.json,CC-BY-NC-SA-4.0,Only author-owned content; third-party quotations excluded
+covers/book-publication-v1/README.md,CC-BY-NC-SA-4.0,Only author-owned content; third-party quotations excluded
+covers/book-publication-v1/build.py,Apache-2.0,Author-owned build/template/config code; third-party dependencies excluded
+covers/book-publication-v1/cover-a5.tex,Apache-2.0,Author-owned build/template/config code; third-party dependencies excluded
+covers/book-publication-wrap-v1/README.md,CC-BY-NC-SA-4.0,Only author-owned content; third-party quotations excluded
+covers/book-publication-wrap-v1/back-cover-copy.txt,CC-BY-NC-SA-4.0,Only author-owned content; third-party quotations excluded
+covers/book-publication-wrap-v1/back-cover.tex,Apache-2.0,Author-owned build/template/config code; third-party dependencies excluded
+covers/book-publication-wrap-v1/build.py,Apache-2.0,Author-owned build/template/config code; third-party dependencies excluded
+covers/book-publication-wrap-v1/layout-proof.tex,Apache-2.0,Author-owned build/template/config code; third-party dependencies excluded
+covers/book-publication-wrap-v1/spine.tex,Apache-2.0,Author-owned build/template/config code; third-party dependencies excluded
+covers/book-publication-wrap-v1/wraparound.tex,Apache-2.0,Author-owned build/template/config code; third-party dependencies excluded
+epub.css,Apache-2.0,Author-owned build/template/config code; third-party dependencies excluded
+epub.org,Mixed by purpose,Layout code Apache-2.0; author-owned cover text CC-BY-NC-SA-4.0; third-party exceptions ASSETS.org
+frontmatter.org,CC-BY-NC-SA-4.0,Only author-owned content; third-party quotations excluded
+head.org,Apache-2.0,Author-owned build/template/config code; third-party dependencies excluded
+licenses/Apache-2.0.txt,Third-party license text,Unmodified legal text; see ASSETS.org for source
+licenses/CC-BY-NC-SA-4.0.txt,Third-party license text,Unmodified legal text; see ASSETS.org for source
+licenses/SourceHanSerif-OFL.txt,Third-party license text,Unmodified legal text; see ASSETS.org for source
+main.org,CC-BY-NC-SA-4.0,Only author-owned content; third-party quotations excluded
+phone.org,Mixed by purpose,Layout code Apache-2.0; author-owned cover text CC-BY-NC-SA-4.0; third-party exceptions ASSETS.org
+provenance/ai-replacements-2026-12-05.json,CC-BY-NC-SA-4.0,Only author-owned content; third-party quotations excluded
+scripts/export-epub.el,Apache-2.0,Author-owned build/template/config code; third-party dependencies excluded
+scripts/prepare-epub.py,Apache-2.0,Author-owned build/template/config code; third-party dependencies excluded
+scripts/render-vector-illustration.py,Apache-2.0,Author-owned build/template/config code; third-party dependencies excluded
+scripts/vector-illustrations.el,Apache-2.0,Author-owned build/template/config code; third-party dependencies excluded
+provenance/epub-font-sources-2026-12-05.json,CC-BY-NC-SA-4.0,Build provenance factual data; no font binaries included

@@ -1,0 +1,36 @@
+#+include: head.org
+
+#+LATEX_HEADER: \usepackage{geometry}
+#+LATEX_HEADER: \usepackage{pdfpages}
+#+LATEX_HEADER: \geometry{
+#+LATEX_HEADER:     a5paper,
+#+LATEX_HEADER:     top=2.3cm,
+#+LATEX_HEADER:     bottom=2.2cm,
+#+LATEX_HEADER:     inner=2.5cm,            % 装订前按纸张与装订方式复核
+#+LATEX_HEADER:     outer=2.0cm,            % 远离书脊的外侧边距
+#+LATEX_HEADER:     headheight=15pt,
+#+LATEX_HEADER:     headsep=0.6cm,
+#+LATEX_HEADER:     footskip=0.8cm
+#+LATEX_HEADER: }
+
+#+LATEX_HEADER: \AtBeginDocument{\setcounter{tocdepth}{2}}
+
+
+#+BEGIN_EXPORT latex
+\includepdf[pages=1]{covers/book-publication-v1/cover-a5.pdf}
+#+END_EXPORT
+
+#+include: ./frontmatter.org
+
+# 插入标准文本目录
+#+LATEX: \tableofcontents
+
+#+LATEX: \clearpage
+
+#+LATEX: \mainmatter
+
+
+#+include: main.org
+
+
+#+include: backmatter.org

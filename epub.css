@@ -1,0 +1,29 @@
+body {
+  line-height: 1.65;
+  text-align: justify;
+  overflow-wrap: break-word;
+}
+p { margin: 0.65em 0; }
+h1, h2, h3, h4 {
+  line-height: 1.4;
+  text-align: left;
+  break-after: avoid;
+}
+h1 { font-size: 1.6em; }
+h2 { font-size: 1.3em; }
+h3 { font-size: 1.15em; }
+img { max-width: 100%; height: auto; }
+figure, .figure { margin: 1em 0; text-align: center; }
+figcaption, .figure p:last-child { font-size: 0.9em; }
+blockquote {
+  margin: 1em;
+  padding-left: 0.8em;
+  border-left: 0.15em solid #999;
+}
+table { border-collapse: collapse; max-width: 100%; margin: 1em auto; }
+th, td { border: 1px solid #999; padding: 0.3em 0.5em; }
+.book-title { text-align: center; margin: 2em 0; break-after: page; }
+.book-name { font-size: 2em; font-weight: bold; }
+.logo { width: 35%; margin: 1.5em auto; }
+.footref { vertical-align: super; font-size: 0.8em; }
+.footdef { margin: 0.7em 0; }

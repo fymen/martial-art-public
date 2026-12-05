@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1543" viewBox="80 160 840 540">
+  <title>Wuji stance — perpendicular foot axes</title>
+  <desc>Upper markers lie on the toe-web contour junction (24,-290) before the sole horizontal scale of .85. Lower markers are at heel centers (0,0). Each dashed axis passes through both markers. Both feet rotate about their fixed heel centers so the axes meet at exactly 90 degrees. The visible label is ≈90°.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 Z" fill="black"/>
+    </marker>
+    <g id="foot-and-axis">
+      <path transform="scale(.85 1)" fill="white" stroke="black" stroke-width="3.3" stroke-linejoin="round" stroke-linecap="round"
+        d="M0 38 C-24 38 -43 21 -43 -5 C-43 -47 -48 -85 -59 -121 C-69 -156 -79 -186 -72 -211
+        C-83 -221 -86 -235 -77 -243 C-70 -249 -61 -245 -56 -237
+        C-68 -250 -67 -264 -57 -270 C-48 -276 -38 -267 -33 -258
+        C-46 -272 -42 -287 -31 -292 C-20 -297 -11 -287 -7 -278
+        C-18 -292 -13 -307 -1 -311 C12 -315 20 -300 24 -290
+        C15 -309 20 -329 35 -331 C52 -333 62 -314 62 -296 C62 -278 54 -264 59 -246
+        C66 -225 68 -208 63 -189 C56 -161 41 -137 36 -110 C30 -82 42 -49 39 -18
+        C37 15 23 38 0 38 Z"/>
+      <path id="foot-direction" d="M27.434482758621 -390 L0 0" fill="none" stroke="black" stroke-width="2" stroke-dasharray="9 7"/>
+      <g fill="black"><circle id="forefoot-point" cx="20.4" cy="-290" r="5.5"/><circle id="heel-point" cx="0" cy="0" r="5.5"/></g>
+    </g>
+  </defs>
+  <rect x="80" y="160" width="840" height="540" fill="white"/>
+  <use id="left-foot" href="#foot-and-axis" transform="translate(452 510) rotate(-49.023833294987)"/>
+  <use id="right-foot" href="#foot-and-axis" transform="translate(548 510) rotate(49.023833294987) scale(-1 1)"/>
+  <g fill="none" stroke="black" stroke-width="2" stroke-dasharray="9 7">
+    <path d="M452 510 V656"/><path d="M548 510 V656"/>
+  </g>
+  <g fill="none" stroke="black" stroke-width="2.4" marker-start="url(#arrow)" marker-end="url(#arrow)">
+    <!-- Center (500,558); arc endpoints lie on the two perpendicular dashed axes. -->
+    <path id="angle-arc" d="M359.9928573251 417.9928573251 A198 198 0 0 1 640.0071426749 417.9928573251"/>
+    <path id="heel-spacing" d="M460 630 H540"/>
+  </g>
+  <text x="500" y="339" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="44" fill="black">≈90°</text>
+</svg>

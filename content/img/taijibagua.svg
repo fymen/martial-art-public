@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="2400" viewBox="0 0 360 360">
+<title>Taiji and eight trigrams</title>
+<desc>Vector reconstruction preserving the eight trigram patterns and clockwise positions of the original illustration. No visible text.</desc>
+<rect width="360" height="360" fill="white"/>
+<g id="trigrams" fill="black">
+<g id="trigram-0" transform="rotate(0 180 180)" data-outer-to-inner="110">
+<rect x="153" y="72" width="54" height="8"/>
+<rect x="153" y="84" width="54" height="8"/>
+<rect x="153" y="96" width="23" height="8"/>
+<rect x="184" y="96" width="23" height="8"/>
+</g>
+<g id="trigram-1" transform="rotate(45 180 180)" data-outer-to-inner="001">
+<rect x="153" y="72" width="23" height="8"/>
+<rect x="184" y="72" width="23" height="8"/>
+<rect x="153" y="84" width="23" height="8"/>
+<rect x="184" y="84" width="23" height="8"/>
+<rect x="153" y="96" width="54" height="8"/>
+</g>
+<g id="trigram-2" transform="rotate(90 180 180)" data-outer-to-inner="100">
+<rect x="153" y="72" width="54" height="8"/>
+<rect x="153" y="84" width="23" height="8"/>
+<rect x="184" y="84" width="23" height="8"/>
+<rect x="153" y="96" width="23" height="8"/>
+<rect x="184" y="96" width="23" height="8"/>
+</g>
+<g id="trigram-3" transform="rotate(135 180 180)" data-outer-to-inner="010">
+<rect x="153" y="72" width="23" height="8"/>
+<rect x="184" y="72" width="23" height="8"/>
+<rect x="153" y="84" width="54" height="8"/>
+<rect x="153" y="96" width="23" height="8"/>
+<rect x="184" y="96" width="23" height="8"/>
+</g>
+<g id="trigram-4" transform="rotate(180 180 180)" data-outer-to-inner="111">
+<rect x="153" y="72" width="54" height="8"/>
+<rect x="153" y="84" width="54" height="8"/>
+<rect x="153" y="96" width="54" height="8"/>
+</g>
+<g id="trigram-5" transform="rotate(225 180 180)" data-outer-to-inner="011">
+<rect x="153" y="72" width="23" height="8"/>
+<rect x="184" y="72" width="23" height="8"/>
+<rect x="153" y="84" width="54" height="8"/>
+<rect x="153" y="96" width="54" height="8"/>
+</g>
+<g id="trigram-6" transform="rotate(270 180 180)" data-outer-to-inner="000">
+<rect x="153" y="72" width="23" height="8"/>
+<rect x="184" y="72" width="23" height="8"/>
+<rect x="153" y="84" width="23" height="8"/>
+<rect x="184" y="84" width="23" height="8"/>
+<rect x="153" y="96" width="23" height="8"/>
+<rect x="184" y="96" width="23" height="8"/>
+</g>
+<g id="trigram-7" transform="rotate(315 180 180)" data-outer-to-inner="101">
+<rect x="153" y="72" width="54" height="8"/>
+<rect x="153" y="84" width="23" height="8"/>
+<rect x="184" y="84" width="23" height="8"/>
+<rect x="153" y="96" width="54" height="8"/>
+</g>
+</g>
+<g id="taiji">
+<circle cx="180" cy="180" r="58" fill="white" stroke="black" stroke-width="1.6"/>
+<path d="M180 122 A58 58 0 0 0 180 238 A29 29 0 0 0 180 180 A29 29 0 0 1 180 122 Z" fill="black"/>
+<circle cx="180" cy="151" r="10" fill="black"/>
+<circle cx="180" cy="209" r="10" fill="white"/>
+</g>
+</svg>

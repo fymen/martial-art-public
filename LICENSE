@@ -1,0 +1,16 @@
+Copyright © 2026 风茂 / Oscar Qi / 不正经拳社
+
+本项目按文件用途分区许可，并非由接收者任选一个许可证：
+
+* 作者有权许可的书稿、出版文案、说明文档及插图：CC BY-NC-SA 4.0。
+  全文：licenses/CC-BY-NC-SA-4.0.txt
+* 作者有权许可的构建代码、排版模板和配置：Apache License 2.0。
+  全文：licenses/Apache-2.0.txt
+* 引文、古书图版、平台图形及字体等第三方材料不因收录而重新许可。
+  详见 ASSETS.org、LICENSE-SCOPE.csv 和 backmatter.org 的署名。
+
+逐文件范围：LICENSE-SCOPE.csv。文件内明确的第三方声明优先。
+AI 素材的许可仅及作者依法可授予的权利，不保证纯 AI 输出拥有独立版权。
+署名建议：风茂《不正经拳论》，注明来源版本、修改及内容许可。
+CC BY-NC-SA 含非商业条件，书稿不称为 OSI 意义的软件开源。
+品牌图形的版权许可不授予商标权或官方背书。

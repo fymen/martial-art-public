@@ -1,0 +1,29 @@
+#+TITLE: 公开快照验证记录
+#+DATE: 2026-12-05
+
+* 范围
+新建独立源码快照，81 项逐文件清单见 LICENSE-SCOPE.csv，其中 34 项图像/矢量素材。使用当前作者工作稿，保留其原有第一章与 head.org 修改；仅第一章的目标图注与路径为本轮精确编辑。原库不提交，不改原远程和历史。未复制 .git、私有报告、agent/本机状态、凭据或三个被替换网络图。
+
+* 通过的检查
+- 逐文件清单与源码对应，仓库内符号链接指向 content/img；本地 Org 图片及 INCLUDE 路径无缺失。EPUB 导出器的全书内部 ID 解析通过。
+- 对清单文本扫描常见 AWS/GitHub/OpenAI token、私钥、密码/密钥赋值、URL 内嵌口令：0 命中。二进制未作全面 OCR/元数据审计，不声称扫描能排除一切秘密。
+- 内置 image_gen 新生成三张位图，无输入参考图；完整 prompt 和工具记录已保存。正文旧文件引用和《香菱赋诗》整篇转载已移除；微博原文 URL 未找到可靠结果，诚实标待核。古典情节链接已核实。
+- make pdf 与 make epub 完成。book.pdf：197 页，419.53×595.28 pt（A5）；phone.pdf：271 页，255.12×453.54 pt（90×160 mm）。实际输出有本轮版权说明与 AI 图注，文本无旧长篇转载。抽查 A5 五页、手机四页，文字及新图片清晰、无截断。
+- A5 生成 TeX 独立再跑两遍 XeLaTeX，最终日志无缺字、未定义引用或 Overfull；仍有 inputenc/xeCJK 重定义提示，以及思源宋体斜体缺失而使用默认字形的既有提示。Org 汇总日志曾显示 undefined-reference 警告；独立两遍日志和最终提取文本未见残留问号引用。未做全书逐页视觉审校。
+- 最终 EPUB ZIP 完整，100 条目；OPF 96 个资源均存在。包含可读 font-license.html、实际字体版权和 OFL 全文。Regular/Bold 内部族名 Martial Book Serif、PostScript/CFF 名 MartialBookSerif-Regular/Bold；保留 2017–2024 Adobe 版权，nameID 13/14 含 OFL 全文/链接。元数据 description 含内容许可与第三方例外。
+- 删除 Calibre 的 --subset-embedded-fonts 二次子集步骤，以免其剥除已写入的许可元数据；fontTools 已完成所需子集。
+
+* 环境与局限
+GNU/Linux，Emacs 31.1，XeTeX/TeX Live 2025，Calibre 9.17，GNU Make 4.4.1，系统 Python 3.14.10。字体 Source Han Serif 2.003，TTC 索引 12/27，SHA-256 见 provenance/epub-font-sources-2026-12-05.json。
+默认 PATH 的 TeX 环境缺少 ctexbook.cls，改用本机已安装的含 ctex 的 texlive-combined-2025/bin 前置 PATH 后构建通过；未修改系统环境。可复现依赖锁仍待完善。
+未安装 EPUBCheck，未宣称通过其完整规范验证。未运行未修改的其他封面展开/勒口目标；A5 正封依赖在 make pdf 中已生成。
+古书扫描出处、现代引文版次页码及部分视频链接按作者要求延期。现有第三方署名和许可例外保留，不认定为作者原创。
+
+* GitHub 发布状态
+本机 gh auth status 在沙箱内外均返回：You are not logged into any GitHub hosts.
+gh api user 和仓库重名检查因未登录返回认证要求，尚无法核实登录身份、重名或创建/推送新公开库。未更改任何现有远程仓库；无公开 URL。此项需终端 gh auth login 后继续。
+
+* 构建产物 SHA-256
+- =book.pdf=：=0b22ba659798a0446d074d44632b1df67eb367e892a45629b3df6ab95833359f=
+- =phone.pdf=：=5dbbf42a6351c6e70ef670262a2b34884aa3e92b2bbd32eb4f5ee4a0fd00ee22=
+- =不正经拳论.epub=：=baaeaa403a33400cfc274975733aa7b1915cbd0d103b6cd27dafd28682befa8f=

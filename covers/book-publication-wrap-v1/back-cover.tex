@@ -1,0 +1,23 @@
+\documentclass[UTF8,fontset=none]{ctexbook}
+\usepackage[papersize={148mm,210mm},margin=0mm]{geometry}
+\usepackage{xcolor,graphicx,tikz,ragged2e}
+\usepackage[hidelinks]{hyperref}
+\setCJKmainfont{Source Han Serif SC}
+\definecolor{paper}{HTML}{F7F4ED}
+\definecolor{ink}{HTML}{303731}
+\definecolor{guide}{HTML}{77746D}
+\pagecolor{paper}\color{ink}\pagestyle{empty}
+\begin{document}\noindent
+\begin{tikzpicture}[remember picture,overlay,x=1mm,y=-1mm]
+\begin{scope}[shift={(current page.north west)}]
+\node[anchor=west,inner sep=0pt,] at (22,43) {\fontsize{24}{34.8}\selectfont 求其放心而已矣};
+\node[anchor=north west,inner sep=0pt,text width=104mm,align=left] at (22,74) {
+\fontsize{11.5}{21.5}\selectfont\RaggedRight\setlength{\parindent}{0pt}\setlength{\parskip}{4mm}
+从无极式的静中动，到行拳时的动静如一；从练拳时放下对身心的刻意控制，到行止坐卧间的一炁流行，这本书记录了作者修习内家拳多年的心得和研究。
+
+书中以孙氏形意拳为主要线索，讨论形意、太极、八卦三拳的练法与心法，也借助车轮、螺丝、瓶子等日常事物，解释那些看似玄奥的拳理。文字直指核心，尝试用最简单直白的语言把内家拳最核心的秘密分享给读者。\par
+};
+\node[anchor=center,inner sep=0pt,] at (26.6,190) {\fontsize{10}{14.5}\selectfont \includegraphics[width=12mm]{content/img/phoenix-logo-refined.pdf}};
+\node[anchor=west,inner sep=0pt,] at (38,192) {\fontsize{10.5}{15.225}\selectfont 不正经拳社\quad 出品};
+\end{scope}\end{tikzpicture}\null
+\end{document}

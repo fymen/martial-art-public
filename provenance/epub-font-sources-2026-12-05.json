@@ -1,0 +1,16 @@
+[
+  {
+    "file": "SourceHanSerif.ttc",
+    "index": 12,
+    "sha256": "ec4bb0925499e1a71bc5829e8b5235ae14cbe7f956c1d9f3e9424f8f8d91820d",
+    "version": "Version 2.003;hotconv 1.1.1;makeotfexe 2.6.0",
+    "style": "Regular"
+  },
+  {
+    "file": "SourceHanSerif.ttc",
+    "index": 27,
+    "sha256": "ec4bb0925499e1a71bc5829e8b5235ae14cbe7f956c1d9f3e9424f8f8d91820d",
+    "version": "Version 2.003;hotconv 1.1.1;makeotfexe 2.6.0",
+    "style": "Bold"
+  }
+]

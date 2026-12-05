@@ -1,0 +1,55 @@
+#+TITLE: 素材与第三方材料声明
+
+作者确认风茂、Oscar Qi、不正经拳社为同一人，其本人作品无合同限制；同意现有姓名、邮箱、叙事、二维码和品牌公开。下表来源分类依据作者于 2026-12-05 的确认，非独立权属鉴定。黑白古书图版已确认来自版权过期古书，其他原有插图由作者确认为 AI；原始生成记录未保存，不补造模型、提示词或取得日期。古书具体版本和扫描出处按作者要求延期补充。
+
+作者授权仅覆盖其依法可授予的权利，第三方底图、引文、平台元素和字体不因收录而取得本项目 CC/Apache 许可；公有领域材料也不新创设版权。原有署名保留。带作者标绘的古书图，其作者新增标绘可按 CC BY-NC-SA 4.0 使用，底图仍为例外。
+
+* 逐图记录
+| 文件 | 来源与用途 | 授权边界 / 待补 |
+|------+------------+----------------|
+| =content/img/bengquan.jpg= | 作者确认：版权过期古书图版（部分有标绘） | 古书底图不纳入新授权；具体版本、页码、扫描链接待补 |
+| =content/img/bengquan1.jpg= | 作者确认：版权过期古书图版（部分有标绘） | 古书底图不纳入新授权；具体版本、页码、扫描链接待补 |
+| =content/img/caigangsi.jpg= | 作者确认：既有 AI 插图 / 示意素材 | 可授予权利适用 CC BY-NC-SA 4.0；原始生成记录待补；不宣称为历史实拍 |
+| =content/img/daogu-jianjue.png= | 作者确认：既有 AI 插图 / 示意素材 | 可授予权利适用 CC BY-NC-SA 4.0；原始生成记录待补；不宣称为历史实拍 |
+| =content/img/dieshi.jpg= | 作者确认：既有 AI 插图 / 示意素材 | 可授予权利适用 CC BY-NC-SA 4.0；原始生成记录待补；不宣称为历史实拍 |
+| =content/img/guanjie.jpg= | 作者确认：既有 AI 插图 / 示意素材 | 可授予权利适用 CC BY-NC-SA 4.0；原始生成记录待补；不宣称为历史实拍 |
+| =content/img/guanjie1.jpg= | 作者确认：既有 AI 插图 / 示意素材 | 可授予权利适用 CC BY-NC-SA 4.0；原始生成记录待补；不宣称为历史实拍 |
+| =content/img/horse-body-ai.png= | 2026-12-05 内置 image_gen 新生成 AI 示意 | 提示词见 provenance/ai-replacements-2026-12-05.json；无参考图；可授予权利适用 CC BY-NC-SA 4.0 |
+| =content/img/horse-motion-ai.png= | 2026-12-05 内置 image_gen 新生成 AI 示意 | 提示词见 provenance/ai-replacements-2026-12-05.json；无参考图；可授予权利适用 CC BY-NC-SA 4.0 |
+| =content/img/id_douyin.jpg= | 作者确认：本人品牌或读者入口 | 作者可授予版权适用 CC BY-NC-SA 4.0；平台元素除外，不授商标/背书权 |
+| =content/img/id_wechat.jpg= | 作者确认：本人品牌或读者入口 | 作者可授予版权适用 CC BY-NC-SA 4.0；平台元素除外，不授商标/背书权 |
+| =content/img/logo.png= | 作者确认：本人品牌或读者入口 | 作者可授予版权适用 CC BY-NC-SA 4.0；平台元素除外，不授商标/背书权 |
+| =content/img/onion-true-self.png= | 作者确认：既有 AI 插图 / 示意素材 | 可授予权利适用 CC BY-NC-SA 4.0；原始生成记录待补；不宣称为历史实拍 |
+| =content/img/phoenix-logo-refined.svg= | 作者确认：本人品牌或读者入口 | 作者可授予版权适用 CC BY-NC-SA 4.0；平台元素除外，不授商标/背书权 |
+| =content/img/qiang.jpg= | 作者确认：既有 AI 插图 / 示意素材 | 可授予权利适用 CC BY-NC-SA 4.0；原始生成记录待补；不宣称为历史实拍 |
+| =content/img/sanhuajuding.jpg= | 作者确认：既有 AI 插图 / 示意素材 | 可授予权利适用 CC BY-NC-SA 4.0；原始生成记录待补；不宣称为历史实拍 |
+| =content/img/santishi-old.jpg= | 作者确认：版权过期古书图版（部分有标绘） | 古书底图不纳入新授权；具体版本、页码、扫描链接待补 |
+| =content/img/santishi.jpg= | 作者确认：版权过期古书图版（部分有标绘） | 古书底图不纳入新授权；具体版本、页码、扫描链接待补 |
+| =content/img/screw-wood-stable-tip.png= | 作者确认：既有 AI 插图 / 示意素材 | 可授予权利适用 CC BY-NC-SA 4.0；原始生成记录待补；不宣称为历史实拍 |
+| =content/img/shanzi-rotation.png= | 作者确认：既有 AI 插图 / 示意素材 | 可授予权利适用 CC BY-NC-SA 4.0；原始生成记录待补；不宣称为历史实拍 |
+| =content/img/siding.png= | 作者确认：版权过期古书图版（部分有标绘） | 古书底图不纳入新授权；具体版本、页码、扫描链接待补 |
+| =content/img/sizhengbazhu.jpg= | 作者确认：版权过期古书图版（部分有标绘） | 古书底图不纳入新授权；具体版本、页码、扫描链接待补 |
+| =content/img/superficial-back-line-20261022.png= | 作者确认：既有 AI 插图 / 示意素材 | 可授予权利适用 CC BY-NC-SA 4.0；原始生成记录待补；不宣称为历史实拍 |
+| =content/img/taiji.jpg= | 作者确认：版权过期古书图版（部分有标绘） | 古书底图不纳入新授权；具体版本、页码、扫描链接待补 |
+| =content/img/taiji_sixiang_final.jpg= | 作者确认：版权过期古书图版（部分有标绘） | 古书底图不纳入新授权；具体版本、页码、扫描链接待补 |
+| =content/img/taijibagua.png= | 作者确认：既有 AI 插图 / 示意素材 | 可授予权利适用 CC BY-NC-SA 4.0；原始生成记录待补；不宣称为历史实拍 |
+| =content/img/taijibagua.svg= | 作者确认：既有 AI 插图 / 示意素材 | 可授予权利适用 CC BY-NC-SA 4.0；原始生成记录待补；不宣称为历史实拍 |
+| =content/img/tishoushangshi.jpg= | 作者确认：版权过期古书图版（部分有标绘） | 古书底图不纳入新授权；具体版本、页码、扫描链接待补 |
+| =content/img/tuoluo.jpg= | 作者确认：既有 AI 插图 / 示意素材 | 可授予权利适用 CC BY-NC-SA 4.0；原始生成记录待补；不宣称为历史实拍 |
+| =content/img/typhoon-eye-ai.png= | 2026-12-05 内置 image_gen 新生成 AI 示意 | 提示词见 provenance/ai-replacements-2026-12-05.json；无参考图；可授予权利适用 CC BY-NC-SA 4.0 |
+| =content/img/wudao1.jpg= | 作者确认：既有 AI 插图 / 示意素材 | 可授予权利适用 CC BY-NC-SA 4.0；原始生成记录待补；不宣称为历史实拍 |
+| =content/img/wuji.jpg= | 作者确认：版权过期古书图版（部分有标绘） | 古书底图不纳入新授权；具体版本、页码、扫描链接待补 |
+| =content/img/wuji_feet.png= | 作者确认：既有 AI 插图 / 示意素材 | 可授予权利适用 CC BY-NC-SA 4.0；原始生成记录待补；不宣称为历史实拍 |
+| =content/img/wuji_feet.svg= | 作者确认：既有 AI 插图 / 示意素材 | 可授予权利适用 CC BY-NC-SA 4.0；原始生成记录待补；不宣称为历史实拍 |
+
+* 排除和替换
+旧网络素材 typhoon-eye.png、horse2.jpg、horse3.jpg 不在公开包中，正文已改用新 AI 示意，不复制或仿制旧图。新图不对应真实卫星观测或任何名画。
+
+* 引文与阅读线索
+书稿保留 backmatter.org 已有参考文献及正文署名，现代引文仍归各权利人，不纳入 CC 授权。具体版次页码及部分视频发布信息按作者要求后补。《香菱赋诗》全文已移除；保留“戊己真人”署名和原文链接待核说明，不虚构新浪微博 URL。
+
+后表线图使用 Anatomy Trains 模型作说明，保留 backmatter.org 的来源链接；不是原书图版，医学模型与作者拳理解释须分别理解。
+
+* 字体及外部工具
+源码不捆绑系统字体。EPUB 实际生成的思源宋体子集为 OFL-1.1，内名 Martial Book Serif；实际输入字体版权随生成包保留。licenses/SourceHanSerif-OFL.txt 来自 Adobe 2.003 标签（其独立许可文件仍写 2017–2022；本机字体元数据写 2017–2024，脚本保留实际版权）。详见 BUILDING.org。
+许可证文本是第三方法律文本，不主张作者原创版权：Apache 全文取自 apache.org/licenses/LICENSE-2.0.txt；CC 全文取自 idleberg/Creative-Commons-Markdown 的 4.0/by-nc-sa.markdown（官方 legalcode.txt 在本机请求返回 403），对应官方 https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.en 。

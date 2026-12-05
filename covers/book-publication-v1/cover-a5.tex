@@ -1,0 +1,32 @@
+\documentclass[UTF8,fontset=none]{ctexbook}
+\usepackage[papersize={148mm,210mm},margin=0mm]{geometry}
+\usepackage{xcolor,graphicx,tikz}
+\usepackage[hidelinks]{hyperref}
+\setCJKmainfont{Source Han Serif SC}
+\setmainfont{TeX Gyre Pagella}
+\definecolor{paper}{HTML}{F7F4ED}
+\definecolor{ink}{HTML}{303731}
+\pagecolor{paper}
+\color{ink}
+\pagestyle{empty}
+\hypersetup{pdftitle={不正经拳论：内家拳研习心得},pdfauthor={风茂}}
+\begin{document}
+\noindent\begin{tikzpicture}[remember picture,overlay]
+  \node[anchor=center,align=center,inner sep=0pt,text width=124mm]
+    at ([yshift=-43mm]current page.north)
+    {{\xeCJKsetup{CJKglue=\hskip1.2pt}\bfseries\fontsize{62}{72}\selectfont 不正经拳论}};
+  \node[anchor=center,align=center,inner sep=0pt]
+    at ([yshift=-64mm]current page.north)
+    {{\xeCJKsetup{CJKglue=\hskip1.4pt}\fontsize{16.5}{23}\selectfont 内家拳研习心得}};
+  % Optical centering compensates for the emblem's asymmetric source margins.
+  \node[anchor=center,inner sep=0pt]
+    at ([xshift=-1.1mm,yshift=-105.3mm]current page.north)
+    {\includegraphics[width=44mm]{content/img/phoenix-logo-refined.pdf}};
+  \node[anchor=center,align=center,inner sep=0pt]
+    at ([yshift=-151mm]current page.north)
+    {{\fontsize{18.5}{26}\selectfont 风茂\quad 著}};
+  \node[anchor=center,align=center,inner sep=0pt]
+    at ([yshift=-192mm]current page.north)
+    {{\fontsize{15.5}{22}\selectfont 不正经拳社\quad 出品}};
+\end{tikzpicture}\null
+\end{document}
