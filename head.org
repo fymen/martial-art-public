@@ -13,11 +13,13 @@
 
 #+LATEX_HEADER: \usepackage{xcolor}
 #+LATEX_HEADER: \usepackage{emptypage}
-#+LATEX_HEADER: \setCJKmainfont{Source Han Serif SC}
+# Allow extra inter-word stretch before overflowing narrow phone paragraphs.
+#+LATEX_HEADER: \emergencystretch=1em
+#+LATEX_HEADER: \setCJKmainfont[SlantedFont={Source Han Serif SC}]{Source Han Serif SC}
 #+LATEX_HEADER: \setCJKsansfont{Source Han Sans SC}
 
 # 显式字体命令也使用完整字库，避免继续调用默认的 Fandol 字体。
-#+LATEX_HEADER: \setCJKfamilyfont{zhsong}{Source Han Serif SC}
+#+LATEX_HEADER: \setCJKfamilyfont{zhsong}[SlantedFont={Source Han Serif SC}]{Source Han Serif SC}
 #+LATEX_HEADER: \setCJKfamilyfont{zhhei}{Source Han Sans SC}
 #+LATEX_HEADER: \setCJKfamilyfont{zhfs}[BoldFont={LXGW WenKai Medium}]{LXGW WenKai}
 #+LATEX_HEADER: \setCJKfamilyfont{zhkai}[BoldFont={LXGW WenKai Medium}]{LXGW WenKai}
