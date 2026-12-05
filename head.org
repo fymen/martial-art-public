@@ -13,8 +13,6 @@
 
 #+LATEX_HEADER: \usepackage{xcolor}
 #+LATEX_HEADER: \usepackage{emptypage}
-# Allow extra inter-word stretch before overflowing narrow phone paragraphs.
-#+LATEX_HEADER: \emergencystretch=3em
 #+LATEX_HEADER: \setCJKmainfont[SlantedFont={Source Han Serif SC}]{Source Han Serif SC}
 #+LATEX_HEADER: \setCJKsansfont{Source Han Sans SC}
 
@@ -35,7 +33,7 @@
 #+LATEX_HEADER: \clubpenalty=10000
 #+LATEX_HEADER: \widowpenalty=10000
 #+LATEX_HEADER: \displaywidowpenalty=10000
-#+LATEX_HEADER: \setlength{\emergencystretch}{1em}
+#+LATEX_HEADER: \setlength{\emergencystretch}{3em}
 #+LATEX_HEADER: \ctexset{section={beforeskip=1.2\baselineskip,afterskip=0.5\baselineskip},subsection={beforeskip=\baselineskip,afterskip=0.4\baselineskip}}
 
 # TOC
