@@ -1,5 +1,7 @@
 # 不正经拳论
 
+公开仓库：[fymen/martial-art-public](https://github.com/fymen/martial-art-public)（PUBLIC，默认分支 `main`）。
+
 本仓库仅管理原版书稿，以及生成整书和书籍封面的必要源码与素材。
 
 ## 正文与素材

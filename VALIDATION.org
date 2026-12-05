@@ -20,8 +20,12 @@ GNU/Linux，Emacs 31.1，XeTeX/TeX Live 2025，Calibre 9.17，GNU Make 4.4.1，�
 古书扫描出处、现代引文版次页码及部分视频链接按作者要求延期。现有第三方署名和许可例外保留，不认定为作者原创。
 
 * GitHub 发布状态
-本机 gh auth status 在沙箱内外均返回：You are not logged into any GitHub hosts.
-gh api user 和仓库重名检查因未登录返回认证要求，尚无法核实登录身份、重名或创建/推送新公开库。未更改任何现有远程仓库；无公开 URL。此项需终端 gh auth login 后继续。
+公开仓库：[[https://github.com/fymen/martial-art-public][fymen/martial-art-public]]。
+Owner：fymen。可见性：PUBLIC（isPrivate=false）。默认分支：main。
+初始发布提交：=131c35e9343183f4a2114cbec3def90a9e11d3a6=。
+
+已通过 gh 核实登录身份；创建前目标仓库查询返回 HTTP 404，随后新建公开库并推送成功。GitHub main ref 与 git ls-remote HEAD 均确认初始发布提交一致，远端 81 项文件与 LICENSE-SCOPE.csv 精确匹配。
+本次仅更新发布说明；上述哈希固定指向初始快照，最新 HEAD 以 GitHub main 为准，避免文档提交自引用。无剩余发布阻塞，原仓库远程、历史和可见性未改动。
 
 * 构建产物 SHA-256
 - =book.pdf=：=0b22ba659798a0446d074d44632b1df67eb367e892a45629b3df6ab95833359f=
