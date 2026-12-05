@@ -151,8 +151,8 @@
 
 #+NAME: fig:typhoon
 #+ATTR_LATEX: :width 0.65\textwidth
-#+CAPTION: 台风风眼（AI 示意，非实测卫星影像）
-[[file:img/typhoon-eye-ai.png]]
+#+CAPTION: 台风的风眼（图源待核）
+[[file:img/typhoon-eye.png]]
 
 人体虽不能与台风的运动机制直接类比，但从拳术体会的角度看，这一现象具有启发意义：周身可以不断调整变化，而身体仍能保持内在的协调与稳定。
 
@@ -1314,8 +1314,6 @@
 因此，孙先生说：“要做神仙，须精劈拳。”
 
 #+begin_export latex
-\newpage
-\newpage
 #+end_export
 *** 练用不二
 孙存周先生曾讲，孙氏三拳若各只练一式，形意练劈拳，太极练懒扎衣，八卦练单换掌。
@@ -1336,8 +1334,6 @@
 
 拳经所谓“硬打硬进无遮拦”，也即“你打你的，我打我的”。
 #+begin_export latex
-\newpage
-\newpage
 #+end_export
 *** 起钻落翻
 孙氏拳以形意拳为基础；形意拳的关键，则在起钻落翻。

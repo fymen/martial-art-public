@@ -5,6 +5,7 @@ Source, environment and artifact checks deliberately operate on real book files.
 import argparse
 from html import unescape
 import csv
+import hashlib
 from io import BytesIO
 import json
 import os
@@ -41,8 +42,20 @@ def sources():
     assets = {p for p in tracked if p.startswith('content/img/')}
     ledger = set(re.findall(r'=([^=\n]+)=', (ROOT / 'ASSETS.org').read_text()))
     require(assets <= ledger, f'Assets missing from ledger: {assets - ledger}')
-    for old in ('horse2.jpg', 'horse3.jpg', 'typhoon-eye.png'):
-        require(not (ROOT / 'content/img' / old).exists(), f'Excluded network image: {old}')
+    # The v1.0 source restores the user's original network images. Verify the
+    # declared bytes and third-party exclusion instead of the retired AI policy.
+    history = json.loads((ROOT / 'provenance/ai-replacements-2026-12-05.json').read_text())
+    require(history['status'] == 'withdrawn_before_v1.0_originals_restored',
+            'AI replacement provenance must record withdrawal')
+    scopes = {row['path']: row['license_or_scope'] for row in rows}
+    for entry in history['assets']:
+        require(not (ROOT / entry['file']).exists(), f'Withdrawn AI image remains: {entry["file"]}')
+        restored = entry['restored_file']
+        require(restored in assets, f'Restored original missing from source: {restored}')
+        require(hashlib.sha256((ROOT / restored).read_bytes()).hexdigest() == entry['restored_sha256'],
+                f'Restored original bytes changed: {restored}')
+        require(scopes[restored] == 'Third-party; excluded from author licenses',
+                f'Network image must remain outside author licenses: {restored}')
     for p in tracked:
         require(not p.startswith(('reports/', '.aws/', '.codex/', '.agent-shell/')), f'Private path: {p}')
         path = ROOT / p
