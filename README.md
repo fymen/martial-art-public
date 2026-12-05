@@ -14,10 +14,10 @@
 
 ## 先选一本，慢慢看
 
-| 阅读版本 | 适合怎样读 |
+| 版本 | 适合怎样读 |
 | --- | --- |
-| [手机 PDF](https://github.com/fymen/martial-art-public/releases/download/v1.0/buzhengjing-quanlun-v1.0-phone.pdf) | 竖屏随手读；90 × 160 mm，固定版式。 |
-| [A5 PDF](https://github.com/fymen/martial-art-public/releases/download/v1.0/buzhengjing-quanlun-v1.0-a5.pdf) | 电脑或平板细读；148 × 210 mm，也便于按 A5 尺寸打印。 |
+| [手机&nbsp;PDF](https://github.com/fymen/martial-art-public/releases/download/v1.0/buzhengjing-quanlun-v1.0-phone.pdf) | 竖屏随手读；90 × 160 mm，固定版式。 |
+| [A5&nbsp;PDF](https://github.com/fymen/martial-art-public/releases/download/v1.0/buzhengjing-quanlun-v1.0-a5.pdf) | 电脑或平板细读；148 × 210 mm，也便于按 A5 尺寸打印。 |
 | [EPUB](https://github.com/fymen/martial-art-public/releases/download/v1.0/buzhengjing-quanlun-v1.0.epub) | 电子书阅读器或阅读 App；按屏幕重排，可调整字号。 |
 
 以上均为 **v1.0 发布版**。完整文件、校验和与许可包见 [Releases](https://github.com/fymen/martial-art-public/releases/tag/v1.0)；分发成书时请一并保留其中的许可与素材声明。
