@@ -50,7 +50,6 @@ in {
   env = {
     LANG = "C.UTF-8";
     LC_ALL = "C.UTF-8";
-    TZ = "UTC";
     QT_QPA_PLATFORM = "offscreen";
     FONTCONFIG_FILE = "${fontConfig}";
     FONTCONFIG_PATH = "${pkgs.emptyDirectory}";
@@ -60,6 +59,8 @@ in {
     SOURCE_DATE_EPOCH = "1796428800";
   };
   enterShell = ''
+    # stdenv unsets TZ during initialization; set it after that hook.
+    export TZ=UTC
     export HOME="$DEVENV_ROOT/build/runtime/home"
     export XDG_CONFIG_HOME="$HOME/.config"
     export XDG_CACHE_HOME="$HOME/.cache"

@@ -89,6 +89,8 @@ def environment():
         require(style in result[1].split(','), f'Wrong style for {family}: {result[1]}')
         fonts.append({'family': family, 'style': style, 'file': Path(result[2]).name})
     if os.environ.get('BOOK_FONT_DIRS'):
+        require(os.environ.get('TZ') == 'UTC', 'Locked environment must use UTC')
+        require(os.environ.get('LC_ALL') == 'C.UTF-8', 'Locked environment must use C.UTF-8')
         allowed = [Path(p).resolve() for p in os.environ['BOOK_FONT_DIRS'].split(':')]
         # Nix font packages can link individual files to another locked output.
         allowed_files = {font.resolve() for directory in allowed
@@ -111,7 +113,8 @@ def environment():
                                check=True).stderr.splitlines()[0],
     }
     return {'fonts': fonts, 'versions': versions,
-            'font_sources_isolated': bool(os.environ.get('BOOK_FONT_DIRS'))}
+            'font_sources_isolated': bool(os.environ.get('BOOK_FONT_DIRS')),
+            'locale': os.environ.get('LC_ALL'), 'timezone': os.environ.get('TZ')}
 
 
 def logs():
