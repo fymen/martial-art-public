@@ -80,3 +80,8 @@ scripts/prepare-epub.py,Apache-2.0,Author-owned build/template/config code; thir
 scripts/render-vector-illustration.py,Apache-2.0,Author-owned build/template/config code; third-party dependencies excluded
 scripts/vector-illustrations.el,Apache-2.0,Author-owned build/template/config code; third-party dependencies excluded
 provenance/epub-font-sources-2026-12-05.json,CC-BY-NC-SA-4.0,Build provenance factual data; no font binaries included
+.github/workflows/book-quality.yml,Apache-2.0,Author-owned quality/build code and configuration; external tools/fonts excluded
+scripts/check-book.py,Apache-2.0,Author-owned quality/build code and configuration; external tools/fonts excluded
+scripts/check-epub.py,Apache-2.0,Author-owned quality/build code and configuration; external tools/fonts excluded
+scripts/install-ci-assets.py,Apache-2.0,Author-owned quality/build code and configuration; external tools/fonts excluded
+scripts/ci-assets.json,Apache-2.0,Author-owned quality/build code and configuration; external tools/fonts excluded

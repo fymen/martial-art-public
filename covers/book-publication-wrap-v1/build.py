@@ -1,6 +1,11 @@
 """Build coordinated back cover, provisional spine, and vector wraparound proofs."""
 from pathlib import Path
 import hashlib,json,re,shutil,subprocess
+# ImageMagick 7 uses magick; Ubuntu 24.04 supplies ImageMagick 6 convert.
+MAGICK = shutil.which('magick') or shutil.which('convert')
+if not MAGICK:
+    raise RuntimeError('ImageMagick 6 or 7 is required')
+
 P=Path(__file__).resolve().parent
 ROOT=P.parents[1]
 OUT=ROOT/'covers/book-publication-wrap-v1'
@@ -30,7 +35,7 @@ def build(name,required,width,height,dpi=300):
  fonts=subprocess.check_output(['pdffonts',str(pdf)],text=True)
  assert all(re.search(r'\s+yes\s+yes\s+yes\s+',line) for line in fonts.splitlines()[2:]),fonts
  subprocess.run(['pdftoppm','-f','1','-l','1','-singlefile','-r',str(dpi),'-png',str(pdf),str(OUT/name)],check=True)
- subprocess.run(['magick',str(OUT/(name+'.png')),'-resize','1500x1050',str(OUT/(name+'-preview.png'))],check=True)
+ subprocess.run([MAGICK,str(OUT/(name+'.png')),'-resize','1500x1050',str(OUT/(name+'-preview.png'))],check=True)
  reports[name]={'trim_mm':[width,height],'pdf_vector_only':True,'fonts_embedded':True,'text_checked':True,'layout_warnings':False,'sha256':hashlib.sha256(pdf.read_bytes()).hexdigest()}
 
 build('back-cover',[TAGLINE,*INTRO,'不正经拳社出品'],148,210,400)

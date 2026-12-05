@@ -1,10 +1,16 @@
 """Build an A5 cover with two 75 mm flaps using the current cover artwork."""
+import shutil
 from pathlib import Path
 import argparse
 import hashlib
 import json
 import re
 import subprocess
+
+# ImageMagick 7 uses magick; Ubuntu 24.04 supplies ImageMagick 6 convert.
+MAGICK = shutil.which('magick') or shutil.which('convert')
+if not MAGICK:
+    raise RuntimeError('ImageMagick 6 or 7 is required')
 
 P = Path(__file__).resolve().parent
 ROOT = P.parents[1]
@@ -87,7 +93,7 @@ def build(name, source, width, height, required=(), raster=True):
     if raster:
         subprocess.run(['pdftoppm', '-f', '1', '-l', '1', '-singlefile', '-r', '300',
                         '-png', str(pdf), str(OUT / name)], check=True)
-        subprocess.run(['magick', str(OUT / f'{name}.png'), '-resize', '2000x1200',
+        subprocess.run([MAGICK, str(OUT / f'{name}.png'), '-resize', '2000x1200',
                         str(OUT / f'{name}-preview.png')], check=True)
     return {'size_mm': [width, height], 'pages': 1, 'text_checked': True,
             'fonts_embedded': True, 'no_missing_or_overfull': True,

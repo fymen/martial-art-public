@@ -65,13 +65,18 @@ def prepare(build):
     copyrights = set()
     for style, weight in [("Regular", 400), ("Bold", 700)]:
         result = subprocess.check_output(
-            ["fc-match", "-f", "%{file}\n%{index}\n",
+            ["fc-match", "-f", "%{family}\n%{style}\n%{file}\n%{index}\n",
              f"Source Han Serif SC:style={style}"], text=True,
         ).splitlines()
-        font = TTFont(result[0], fontNumber=int(result[1]))
+        if "Source Han Serif SC" not in result[0].split(",") or style not in result[1].split(","):
+            raise ValueError(f"Refusing font fallback for Source Han Serif SC {style}: {result[:2]}")
+        font_path, font_index = result[2], int(result[3])
+        font = TTFont(font_path, fontNumber=font_index)
+        if not any("Adobe" in n.toUnicode() for n in font["name"].names if n.nameID == 0):
+            raise ValueError("Source Han Serif input lacks expected Adobe copyright")
         copyrights.update(n.toUnicode() for n in font["name"].names if n.nameID == 0)
-        font_sources.append({"file": Path(result[0]).name, "index": int(result[1]),
-                             "sha256": hashlib.sha256(Path(result[0]).read_bytes()).hexdigest(),
+        font_sources.append({"file": Path(font_path).name, "index": font_index,
+                             "sha256": hashlib.sha256(Path(font_path).read_bytes()).hexdigest(),
                              "version": font["name"].getDebugName(5), "style": style})
         missing = {c for c in characters if 0x3400 <= ord(c) <= 0x323AF
                    and not c.isspace() and ord(c) not in font.getBestCmap()}

@@ -1,0 +1,59 @@
+name: Book quality
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: book-quality-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  publication:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    env:
+      QT_QPA_PLATFORM: offscreen
+      CALIBRE_CONFIG_DIRECTORY: ${{ runner.temp }}/calibre
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - name: Install Linux build tools (including ctex)
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends emacs-nox calibre \
+            texlive-xetex texlive-lang-chinese texlive-latex-extra texlive-fonts-recommended \
+            fonts-texgyre poppler-utils imagemagick fontconfig python3-fonttools python3-pil \
+            default-jre-headless
+      - name: Install pinned official fonts and EPUBCheck
+        run: python3 scripts/install-ci-assets.py
+      - name: Record actual environment
+        run: |
+          mkdir -p build/quality
+          dpkg-query -W > build/quality/linux-packages.txt
+          emacs --version > build/quality/emacs.txt
+          xelatex --version > build/quality/xelatex.txt
+          calibre-debug --version > build/quality/calibre.txt
+      - name: Build and validate book, EPUB and all cover proofs
+        shell: bash
+        run: |
+          set -euo pipefail
+          make check 2>&1 | tee build/quality/build.log
+      - name: Upload authorized books, proofs, licenses and quality reports
+        if: ${{ always() }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: book-quality-${{ github.sha }}
+          retention-days: 7
+          if-no-files-found: error
+          path: |
+            phone.pdf
+            book.pdf
+            不正经拳论.epub
+            covers/**/*.pdf
+            build/quality/
+            LICENSE
+            LICENSE-SCOPE.csv
+            ASSETS.org
+            licenses/

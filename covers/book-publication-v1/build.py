@@ -1,9 +1,15 @@
 """Build the A5 publication-cover sample using native type and a vector emblem."""
+import shutil
 from pathlib import Path
 import json
 import re
 import subprocess
 import hashlib
+
+# ImageMagick 7 uses magick; Ubuntu 24.04 supplies ImageMagick 6 convert.
+MAGICK = shutil.which('magick') or shutil.which('convert')
+if not MAGICK:
+    raise RuntimeError('ImageMagick 6 or 7 is required')
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
@@ -28,9 +34,9 @@ images = subprocess.check_output(['pdfimages', '-list', str(pdf)], text=True)
 assert len(images.strip().splitlines()) == 2, 'Cover PDF unexpectedly contains a raster image'
 subprocess.run(['pdftoppm', '-f', '1', '-l', '1', '-singlefile', '-r', '400',
                 '-png', str(pdf), str(OUTPUT / 'cover-a5')], check=True)
-subprocess.run(['magick', str(OUTPUT / 'cover-a5.png'), '-quality', '96',
+subprocess.run([MAGICK, str(OUTPUT / 'cover-a5.png'), '-quality', '96',
                 str(OUTPUT / 'cover-a5.jpg')], check=True)
-subprocess.run(['magick', str(OUTPUT / 'cover-a5.png'), '-resize', '740x1050',
+subprocess.run([MAGICK, str(OUTPUT / 'cover-a5.png'), '-resize', '740x1050',
                 str(OUTPUT / 'preview.png')], check=True)
 manifest = {
     'format': 'A5 front-cover sample', 'trim_mm': [148, 210], 'render_dpi': 400,

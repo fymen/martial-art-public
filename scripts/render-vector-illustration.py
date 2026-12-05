@@ -3,11 +3,17 @@
 Run with calibre-debug -e scripts/render-vector-illustration.py -- INPUT.svg.
 Add --pdf-only to preserve any existing JPEG companion during book builds.
 """
+import shutil
 from pathlib import Path
 import argparse
 import subprocess
 import sys
 from qt.core import QApplication, QSvgRenderer, QPdfWriter, QPainter, QPageSize, QPageLayout, QSizeF, QRectF, QMarginsF
+
+# ImageMagick 7 uses magick; Ubuntu 24.04 supplies ImageMagick 6 convert.
+MAGICK = shutil.which('magick') or shutil.which('convert')
+if not MAGICK:
+    raise RuntimeError('ImageMagick 6 or 7 is required')
 
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument('source', type=Path)
@@ -32,7 +38,7 @@ renderer.render(painter, QRectF(0, 0, size.width(), size.height()))
 painter.end()
 del writer
 if not args.pdf_only:
-    subprocess.run(['magick', '-background', 'white', str(source), '-resize', '2400x2400',
+    subprocess.run([MAGICK, '-background', 'white', str(source), '-resize', '2400x2400',
                     '-alpha', 'off', '-quality', '95', str(source.with_suffix('.jpg'))], check=True)
 print(f'Rendered {source.stem}: vector PDF'
       + ('' if args.pdf_only else ' and 2400px JPEG fallback'))
