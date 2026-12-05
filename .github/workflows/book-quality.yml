@@ -26,9 +26,12 @@ jobs:
             texlive-xetex texlive-lang-chinese texlive-latex-extra texlive-fonts-recommended \
             texlive-plain-generic lmodern \
             fonts-texgyre poppler-utils imagemagick fontconfig python3-fonttools python3-pil \
+            libegl1 libopengl0 \
             default-jre-headless
-      - name: Install pinned official fonts and EPUBCheck
-        run: python3 scripts/install-ci-assets.py
+      - name: Install pinned official Calibre, fonts and EPUBCheck
+        run: |
+          python3 scripts/install-ci-assets.py
+          echo "$PWD/build/tools/calibre" >> "$GITHUB_PATH"
       - name: Record actual environment
         run: |
           mkdir -p build/quality

@@ -5,7 +5,7 @@
 
 从仓库根目录运行 =make pdf=、=make epub=、=make covers= 或 =make covers-flaps=。
 =make release= 生成手机/电脑版命名 PDF 与 EPUB。产物不入源码 Git。
-本次真实版本与验证见 VALIDATION.org；CI 固定官方字体和 EPUBCheck 下载版本与 SHA-256，Linux 系统包仍随 Ubuntu 24.04 安全更新，尚非逐字节可复现环境。
+本次真实版本与验证见 VALIDATION.org；CI 固定官方 Calibre、字体和 EPUBCheck 下载版本与 SHA-256/SHA-512，Linux 系统包仍随 Ubuntu 24.04 安全更新，尚非逐字节可复现环境。
 Windows 应启用 Git 符号链接支持；不能创建 =chapters/img= 链接时，将 =content/img= 复制到 =chapters/img= 后再构建。
 
 * 字体
@@ -26,7 +26,7 @@ OFL FAQ 1.11–1.16 区分真正嵌入和随文档打包字体；本项目对 EP
 * 自动质量检查
 =make check-sources= 检查许可/素材清单和 Org 本地及内部引用；=make check-env= 拒绝缺失 ctex、工具或字体静默回退。=make check= 构建两版 PDF、EPUB、正封/封底/书脊/展开图及双勒口，随后检查最终日志、所有 PDF 页面规格/字体嵌入/可提取正文、EPUB 资源和字体许可，再运行完整 EPUBCheck（警告也失败）。本地须安装 EPUBCheck 5.4.0 或设置 =EPUBCHECK_JAR=，缺少时明确失败。
 
-[[.github/workflows/book-quality.yml][GitHub Actions]] 对 push、pull_request 和手动触发执行干净的 Ubuntu 24.04 构建，包含 texlive-lang-chinese，支持 ImageMagick 6/7；各次均检查全部封面。官方字体版本（宋体 2.003、黑体 2.005、文楷 1.530）和 EPUBCheck 5.4.0 的来源与 SHA-256 见 [[scripts/ci-assets.json][依赖清单]]；Actions 固定提交，系统包实际版本随质量报告记录。
+[[.github/workflows/book-quality.yml][GitHub Actions]] 对 push、pull_request 和手动触发执行干净的 Ubuntu 24.04 构建，包含 texlive-lang-chinese，支持 ImageMagick 6/7；各次均检查全部封面。官方 Calibre 9.17.0（隔离解包，避开 Ubuntu 仓库版 EPUB 3 打包错误）、字体版本（宋体 2.003、黑体 2.005、文楷 1.530）和 EPUBCheck 5.4.0 的来源与 SHA-256/SHA-512 见 [[scripts/ci-assets.json][依赖清单]]；Actions 固定提交，系统包实际版本随质量报告记录。
 
 工作流仅 contents:read，无发布凭据、无自动 release，不用 pull_request_target。成功或失败时保留 7 天的 PDF/EPUB/封面、许可和质量报告 artifact，不上传私有材料或下载的字体/工具包。报告在 =build/quality/=；命令失败、缺字、未定义引用和大于 1pt 的溢出失败，微量溢出与现有 CJK 斜体替代明确记录，未知字体替代失败。页数只检查非空，尺寸逐页验证，不固定正文页数。
 

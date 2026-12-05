@@ -1,7 +1,47 @@
 {
-  "serif": {"version": "2.003", "url": "https://github.com/adobe-fonts/source-han-serif/releases/download/2.003R/09_SourceHanSerifSC.zip", "sha256": "8f633642eedf9bf23ab3336faa3d03ce1b56c14d654cd25752bc829c05f79f0d", "fonts": ["SourceHanSerifSC-Regular.otf", "SourceHanSerifSC-Bold.otf"]},
-  "sans": {"version": "2.005", "url": "https://github.com/adobe-fonts/source-han-sans/releases/download/2.005R/09_SourceHanSansSC.zip", "sha256": "ef7364f7ac2564be1ae9c1d74276de2653fe38b73449070398c4fc0b7e032ff1", "fonts": ["SourceHanSansSC-Regular.otf", "SourceHanSansSC-Bold.otf"]},
-  "wenkai-regular": {"version": "1.530", "url": "https://github.com/lxgw/LxgwWenKai/releases/download/v1.530/LXGWWenKai-Regular.ttf", "sha256": "2d73eea94ad808999d90c0000c239a84a33b09d4bc6ab6c5b8bbf1eda8a7fc8b", "fonts": ["LXGWWenKai-Regular.ttf"]},
-  "wenkai-medium": {"version": "1.530", "url": "https://github.com/lxgw/LxgwWenKai/releases/download/v1.530/LXGWWenKai-Medium.ttf", "sha256": "f4b8a34d1f838fe411540cb7c97b1c384ac9738a876c4104500bc42508b2312a", "fonts": ["LXGWWenKai-Medium.ttf"]},
-  "epubcheck": {"version": "5.4.0", "url": "https://github.com/w3c/epubcheck/releases/download/v5.4.0/epubcheck-5.4.0.zip", "sha256": "33350c61038e71dfb3d45a76aed04bf5481e6d5500cb780f6e98db8bbd15a28c"}
+  "serif": {
+    "version": "2.003",
+    "url": "https://github.com/adobe-fonts/source-han-serif/releases/download/2.003R/09_SourceHanSerifSC.zip",
+    "sha256": "8f633642eedf9bf23ab3336faa3d03ce1b56c14d654cd25752bc829c05f79f0d",
+    "fonts": [
+      "SourceHanSerifSC-Regular.otf",
+      "SourceHanSerifSC-Bold.otf"
+    ]
+  },
+  "sans": {
+    "version": "2.005",
+    "url": "https://github.com/adobe-fonts/source-han-sans/releases/download/2.005R/09_SourceHanSansSC.zip",
+    "sha256": "ef7364f7ac2564be1ae9c1d74276de2653fe38b73449070398c4fc0b7e032ff1",
+    "fonts": [
+      "SourceHanSansSC-Regular.otf",
+      "SourceHanSansSC-Bold.otf"
+    ]
+  },
+  "wenkai-regular": {
+    "version": "1.530",
+    "url": "https://github.com/lxgw/LxgwWenKai/releases/download/v1.530/LXGWWenKai-Regular.ttf",
+    "sha256": "2d73eea94ad808999d90c0000c239a84a33b09d4bc6ab6c5b8bbf1eda8a7fc8b",
+    "fonts": [
+      "LXGWWenKai-Regular.ttf"
+    ]
+  },
+  "wenkai-medium": {
+    "version": "1.530",
+    "url": "https://github.com/lxgw/LxgwWenKai/releases/download/v1.530/LXGWWenKai-Medium.ttf",
+    "sha256": "f4b8a34d1f838fe411540cb7c97b1c384ac9738a876c4104500bc42508b2312a",
+    "fonts": [
+      "LXGWWenKai-Medium.ttf"
+    ]
+  },
+  "epubcheck": {
+    "version": "5.4.0",
+    "url": "https://github.com/w3c/epubcheck/releases/download/v5.4.0/epubcheck-5.4.0.zip",
+    "sha256": "33350c61038e71dfb3d45a76aed04bf5481e6d5500cb780f6e98db8bbd15a28c"
+  },
+  "calibre": {
+    "version": "9.17.0",
+    "url": "https://download.calibre-ebook.com/9.17.0/calibre-9.17.0-x86_64.txz",
+    "sha512": "9faf38f6bb0593598208fbde1be247d698a98d9f16e130ca6507049a02b1d9b65f7d10eeca15f5073d0372f7bb2d45d6c63d39a37f1b13a3cbaf81918e715711",
+    "checksum_source": "https://code.calibre-ebook.com/signatures/calibre-9.17.0-x86_64.txz.sha512"
+  }
 }

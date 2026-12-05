@@ -7,6 +7,7 @@ import json
 from pathlib import Path
 import shutil
 import subprocess
+import tarfile
 import urllib.request
 from zipfile import ZipFile
 
@@ -17,12 +18,18 @@ TOOLS.mkdir(parents=True, exist_ok=True)
 FONTS.mkdir(parents=True, exist_ok=True)
 for name, entry in json.loads((ROOT / 'scripts/ci-assets.json').read_text()).items():
     path = TOOLS / Path(entry['url']).name
-    if not path.exists() or hashlib.sha256(path.read_bytes()).hexdigest() != entry['sha256']:
+    algorithm = 'sha256' if 'sha256' in entry else 'sha512'
+    if not path.exists() or hashlib.new(algorithm, path.read_bytes()).hexdigest() != entry[algorithm]:
         with urllib.request.urlopen(entry['url'], timeout=120) as source, path.open('wb') as target:
             shutil.copyfileobj(source, target)
-    if hashlib.sha256(path.read_bytes()).hexdigest() != entry['sha256']:
+    if hashlib.new(algorithm, path.read_bytes()).hexdigest() != entry[algorithm]:
         raise ValueError(f'Checksum mismatch: {name}')
-    if name == 'epubcheck':
+    if name == 'calibre':
+        destination = TOOLS / 'calibre'
+        destination.mkdir(exist_ok=True)
+        with tarfile.open(path) as archive:
+            archive.extractall(destination, filter='data')
+    elif name == 'epubcheck':
         with ZipFile(path) as archive:
             for member in archive.infolist():
                 if not (TOOLS / member.filename).resolve().is_relative_to(TOOLS.resolve()):
@@ -35,5 +42,5 @@ for name, entry in json.loads((ROOT / 'scripts/ci-assets.json').read_text()).ite
                 (FONTS / font).write_bytes(archive.read(member))
     else:
         shutil.copy2(path, FONTS / path.name)
-    print(f'Installed {name} {entry["version"]}; SHA-256 verified')
+    print(f'Installed {name} {entry["version"]}; {algorithm.upper()} verified')
 subprocess.run(['fc-cache', '-f', str(FONTS)], check=True)
