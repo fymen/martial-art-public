@@ -15,7 +15,7 @@
 
 * 初始人工检查的环境与局限
 GNU/Linux，Emacs 31.1，XeTeX/TeX Live 2025，Calibre 9.17，GNU Make 4.4.1，系统 Python 3.14.10。字体 Source Han Serif 2.003，TTC 索引 12/27，SHA-256 见 provenance/epub-font-sources-2026-12-05.json。
-默认 PATH 的 TeX 环境缺少 ctexbook.cls，改用本机已安装的含 ctex 的 texlive-combined-2025/bin 前置 PATH 后构建通过；未修改系统环境。可复现依赖锁仍待完善。
+默认 PATH 的 TeX 环境缺少 ctexbook.cls，改用本机已安装的含 ctex 的 texlive-combined-2025/bin 前置 PATH 后构建通过；未修改系统环境。该初始检查尚未使用依赖锁；当前统一环境见文末原生 devenv 记录。
 初始准备时未安装 EPUBCheck；后续已加入固定版本 5.4.0 的完整规范验证，结果随自动质量报告提供。未运行未修改的其他封面展开/勒口目标；A5 正封依赖在 make pdf 中已生成。
 古书扫描出处、现代引文版次页码及部分视频链接按作者要求延期。现有第三方署名和许可例外保留，不认定为作者原创。
 
@@ -35,4 +35,13 @@ Owner：fymen。可见性：PUBLIC（isPrivate=false）。默认分支：main。
 * 持续自动检查
 当前 =make check= 包含源码/素材/许可清单、内部引用和字体预检，构建两版书本及全部封面，检查最终日志、逐页 PDF 规格、字体嵌入、正文提取、EPUB ZIP/OPF 资源及字体完整许可/内部名称，并运行 EPUBCheck 5.4.0（含警告失败）。本地完整入口已通过；故意损坏内部引用和模拟字体回退也已验证会失败。
 
-[[https://github.com/fymen/martial-art-public/actions/workflows/book-quality.yml][GitHub Actions 运行及报告]]提供每次 push/PR 的干净 Ubuntu 24.04 实际结果。固定字体/EPUBCheck 来源与校验值见 scripts/ci-assets.json，系统包版本记录在对应运行的 artifact 中。页数不锁定；初始记录的页数和哈希仅对应初始构建。自动检查不能替代逐页人工视觉审校和印厂确认。
+[[https://github.com/fymen/martial-art-public/actions/workflows/book-quality.yml][GitHub Actions 运行及报告]]提供每次 push/PR 的干净 Ubuntu 24.04 实际结果。固定字体/EPUBCheck 来源与校验值见 scripts/ci-assets.json，当前工具版本和输入分别记录在对应运行的 artifact 与 devenv.lock 中。页数不锁定；初始记录的页数和哈希仅对应初始构建。自动检查不能替代逐页人工视觉审校和印厂确认。
+
+* 原生 devenv 统一工具链（2026-12-05）
+- 本机与 CI 唯一完整入口：=devenv shell -- make check=；不增加 flake 入口。CLI 精确为 2.4.0；Nixpkgs 固定 =c555305170f8bdcc9d420912c04cdf3d6d61d08c=，模块固定 =a5c34429421e077df6f8f133e502617bedc22206=（上游 2.4.0 标签之后修正 latest-version 元数据的官方提交）。全部输入内容哈希见 devenv.lock。
+- 本地实际版本：Nix 2.35.6、Emacs 31.1／Org 9.8.7、XeTeX 0.999997／TeX Live 2025、Calibre 9.17.0、其 Python 3.14.10／fontTools 4.63.0／Pillow 13.0.0／Qt 6.12.0、OpenJDK 21.0.13.1。字体与 EPUBCheck 使用原清单版本/哈希；Calibre 改由锁定 Nixpkgs 的原生配方提供，不再另装二进制运行时。
+- 隔离环境预检通过，七项要求的字体族/字重均精确匹配。Fontconfig 枚举仅来自锁定字体目录（包含 Nix 字体包内部链接的文件）；故意改用宿主 Fontconfig 后，预检因外部字体明确失败。HOME、配置、缓存和临时目录均在忽略的 build/runtime 下；Emacs -Q，固定 C.UTF-8/UTC。
+- =devenv shell -- make -B check= 全量重建通过；最终模块输入和隔离临时目录修正后，=devenv shell -- make check= 再次完整通过。源码检查覆盖 88 个跟踪文件、34 项素材、25 个内部链接，许可清单精确匹配。
+- 手机 PDF 271 页、90×160 mm、14 项嵌入字体；A5 PDF 197 页、148×210 mm、17 项嵌入字体。全部封面与双勒口构建及其逐项规格/文字/字体检查通过；15 份最终 TeX 日志检查通过。保留既有已知 CJK 斜体替代等非致命提示，未降低缺字、引用或溢出阈值。
+- EPUB 100 个 ZIP 条目、96 个 OPF 资源，两个更名字体的版权/OFL 与内部名称检查通过；EPUBCheck 5.4.0 为 0 fatals／0 errors／0 warnings／0 infos。Actionlint 通过。抽查最新 A5 第 35 页、手机第 50 页和双勒口展开校样的 Poppler 渲染，未见字形错误或裁切；不声称全书逐页人工审校。
+- 首次本地下载时官方缓存较慢；同一签名文件的公开镜像实测更快，按次有界重试后成功。未改系统 Nix 配置，未将本机 store 路径写入源码。CI 使用固定 Nix 2.35.6 安装器及 SHA-256、固定 Actions 提交和同一锁定检查入口；成功或失败均保留诊断与出版物。各提交真实 CI 结论以其关联的 [[https://github.com/fymen/martial-art-public/actions/workflows/book-quality.yml][Book quality 运行]]为准，不用此前取消的 Ubuntu 运行或旧本地结果代替。

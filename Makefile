@@ -59,7 +59,7 @@ $(VECTOR_PDFS): %.pdf: %.svg scripts/render-vector-illustration.py
 $(EPUB_FILE): epub.org phone.org book.org $(BOOK_INPUTS) $(EPUB_TOOLS) Makefile
 	@set -eu; \
 	mkdir -p build/quality; \
-	epub_build_dir=$$(mktemp -d /tmp/martial-art-epub.XXXXXX); \
+	epub_build_dir=$$(mktemp -d "$${TMPDIR:-/tmp}/martial-art-epub.XXXXXX"); \
 	echo "EPUB build directory: $$epub_build_dir"; \
 	emacs --batch -Q --script scripts/export-epub.el "$$epub_build_dir"; \
 	CALIBRE_CONFIG_DIRECTORY="$$epub_build_dir/calibre" calibre-debug -e scripts/prepare-epub.py -- "$$epub_build_dir"; \

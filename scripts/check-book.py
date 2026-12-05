@@ -7,6 +7,7 @@ from html import unescape
 import csv
 from io import BytesIO
 import json
+import os
 from pathlib import Path
 import posixpath
 import re
@@ -87,7 +88,30 @@ def environment():
         require(family in result[0].split(','), f'Font fallback: {family} -> {result[0]}')
         require(style in result[1].split(','), f'Wrong style for {family}: {result[1]}')
         fonts.append({'family': family, 'style': style, 'file': Path(result[2]).name})
-    return {'fonts': fonts}
+    if os.environ.get('BOOK_FONT_DIRS'):
+        allowed = [Path(p).resolve() for p in os.environ['BOOK_FONT_DIRS'].split(':')]
+        # Nix font packages can link individual files to another locked output.
+        allowed_files = {font.resolve() for directory in allowed
+                         for font in directory.rglob('*') if font.is_file()}
+        for filename in output('fc-list', '-f', '%{file}\n').splitlines():
+            require(Path(filename).resolve() in allowed_files,
+                    f'Font outside locked environment: {Path(filename).name}')
+    import PIL
+    import fontTools
+    from qt.core import qVersion
+    versions = {
+        'emacs': output('emacs', '--version').splitlines()[0],
+        'org': output('emacs', '--batch', '-Q', '--eval',
+                      "(progn (require 'org) (princ (org-version)))").strip(),
+        'tex': output('xelatex', '--version').splitlines()[0],
+        'calibre': output('calibre-debug', '--version').strip(),
+        'calibre_python': sys.version.split()[0], 'fontTools': fontTools.__version__,
+        'Pillow': PIL.__version__, 'Qt': qVersion(),
+        'java': subprocess.run(['java', '-version'], capture_output=True, text=True,
+                               check=True).stderr.splitlines()[0],
+    }
+    return {'fonts': fonts, 'versions': versions,
+            'font_sources_isolated': bool(os.environ.get('BOOK_FONT_DIRS'))}
 
 
 def logs():

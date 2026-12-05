@@ -1,4 +1,5 @@
 path,license_or_scope,notes
+.github/workflows/book-quality.yml,Apache-2.0,Author-owned quality/build code and configuration; external tools/fonts excluded
 .gitignore,Apache-2.0,Author-owned build/template/config code; third-party dependencies excluded
 ASSETS.org,CC-BY-NC-SA-4.0,Only author-owned content; third-party quotations excluded
 BUILDING.org,CC-BY-NC-SA-4.0,Only author-owned content; third-party quotations excluded
@@ -65,6 +66,9 @@ covers/book-publication-wrap-v1/build.py,Apache-2.0,Author-owned build/template/
 covers/book-publication-wrap-v1/layout-proof.tex,Apache-2.0,Author-owned build/template/config code; third-party dependencies excluded
 covers/book-publication-wrap-v1/spine.tex,Apache-2.0,Author-owned build/template/config code; third-party dependencies excluded
 covers/book-publication-wrap-v1/wraparound.tex,Apache-2.0,Author-owned build/template/config code; third-party dependencies excluded
+devenv.lock,Apache-2.0,Author-owned build/template/config code; third-party dependencies excluded
+devenv.nix,Apache-2.0,Author-owned build/template/config code; third-party dependencies excluded
+devenv.yaml,Apache-2.0,Author-owned build/template/config code; third-party dependencies excluded
 epub.css,Apache-2.0,Author-owned build/template/config code; third-party dependencies excluded
 epub.org,Mixed by purpose,Layout code Apache-2.0; author-owned cover text CC-BY-NC-SA-4.0; third-party exceptions ASSETS.org
 frontmatter.org,CC-BY-NC-SA-4.0,Only author-owned content; third-party quotations excluded
@@ -75,13 +79,11 @@ licenses/SourceHanSerif-OFL.txt,Third-party license text,Unmodified legal text; 
 main.org,CC-BY-NC-SA-4.0,Only author-owned content; third-party quotations excluded
 phone.org,Mixed by purpose,Layout code Apache-2.0; author-owned cover text CC-BY-NC-SA-4.0; third-party exceptions ASSETS.org
 provenance/ai-replacements-2026-12-05.json,CC-BY-NC-SA-4.0,Only author-owned content; third-party quotations excluded
+provenance/epub-font-sources-2026-12-05.json,CC-BY-NC-SA-4.0,Build provenance factual data; no font binaries included
+scripts/check-book.py,Apache-2.0,Author-owned quality/build code and configuration; external tools/fonts excluded
+scripts/check-epub.py,Apache-2.0,Author-owned quality/build code and configuration; external tools/fonts excluded
+scripts/ci-assets.json,Apache-2.0,Author-owned quality/build code and configuration; external tools/fonts excluded
 scripts/export-epub.el,Apache-2.0,Author-owned build/template/config code; third-party dependencies excluded
 scripts/prepare-epub.py,Apache-2.0,Author-owned build/template/config code; third-party dependencies excluded
 scripts/render-vector-illustration.py,Apache-2.0,Author-owned build/template/config code; third-party dependencies excluded
 scripts/vector-illustrations.el,Apache-2.0,Author-owned build/template/config code; third-party dependencies excluded
-provenance/epub-font-sources-2026-12-05.json,CC-BY-NC-SA-4.0,Build provenance factual data; no font binaries included
-.github/workflows/book-quality.yml,Apache-2.0,Author-owned quality/build code and configuration; external tools/fonts excluded
-scripts/check-book.py,Apache-2.0,Author-owned quality/build code and configuration; external tools/fonts excluded
-scripts/check-epub.py,Apache-2.0,Author-owned quality/build code and configuration; external tools/fonts excluded
-scripts/install-ci-assets.py,Apache-2.0,Author-owned quality/build code and configuration; external tools/fonts excluded
-scripts/ci-assets.json,Apache-2.0,Author-owned quality/build code and configuration; external tools/fonts excluded

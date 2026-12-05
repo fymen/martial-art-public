@@ -33,3 +33,9 @@ __pycache__/
 /covers/**/*.toc
 /covers/*/manifest.json
 /covers/book-publication-flaps-v1/*.tex
+
+# Native devenv state (the lockfile is tracked).
+/.devenv/
+/.direnv/
+/devenv.local.nix
+/devenv.local.yaml

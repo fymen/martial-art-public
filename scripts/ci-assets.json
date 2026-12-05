@@ -38,10 +38,9 @@
     "url": "https://github.com/w3c/epubcheck/releases/download/v5.4.0/epubcheck-5.4.0.zip",
     "sha256": "33350c61038e71dfb3d45a76aed04bf5481e6d5500cb780f6e98db8bbd15a28c"
   },
-  "calibre": {
-    "version": "9.17.0",
-    "url": "https://download.calibre-ebook.com/9.17.0/calibre-9.17.0-x86_64.txz",
-    "sha512": "9faf38f6bb0593598208fbde1be247d698a98d9f16e130ca6507049a02b1d9b65f7d10eeca15f5073d0372f7bb2d45d6c63d39a37f1b13a3cbaf81918e715711",
-    "checksum_source": "https://code.calibre-ebook.com/signatures/calibre-9.17.0-x86_64.txz.sha512"
+  "nix-installer": {
+    "version": "2.35.6",
+    "url": "https://releases.nixos.org/nix/nix-2.35.6/install",
+    "sha256": "6f7bf206efb54cd4941fb274930dbc74fdfc16fcb06757ef261c8d7d69cfd60e"
   }
 }

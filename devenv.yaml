@@ -1,0 +1,9 @@
+# CLI and module APIs are deliberately upgraded together.
+require_version: '=2.4.0'
+clean:
+  enabled: true
+inputs:
+  nixpkgs:
+    url: github:NixOS/nixpkgs/c555305170f8bdcc9d420912c04cdf3d6d61d08c
+  devenv:
+    url: github:cachix/devenv/a5c34429421e077df6f8f133e502617bedc22206?dir=src/modules

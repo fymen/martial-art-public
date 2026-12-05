@@ -11,13 +11,13 @@
 
 ## 构建
 
-需要 Emacs Org、XeLaTeX（含 ctex）、Calibre、Poppler、ImageMagick 及相应字体；完整依赖和操作说明见 [BUILDING.org](BUILDING.org)。
+本机与 CI 使用同一套锁定的原生 devenv 工具链（GNU/Linux x86_64）。安装 Nix 和固定的 devenv 2.4.0，详见 [BUILDING.org](BUILDING.org)。
 
 ```sh
-make pdf     # 手机版与 A5 PDF
-make epub    # EPUB
-make covers  # 封面、封底、书脊和展开图
-make check   # 全部书本/封面构建与质量检查（需 EPUBCheck）
+devenv shell -- make check   # 两版 PDF、EPUB、全部封面及质量检查
+devenv shell -- make pdf     # 仅两版 PDF
+devenv shell -- make epub    # 仅 EPUB
+devenv shell -- make covers  # 封面、封底、书脊和展开图
 ```
 
 [CI](.github/workflows/book-quality.yml) 在每次 push／PR 和手动触发时构建全部书本与封面，检查字体、引用、版面和 EPUB 规范，并保存质量报告。范围与局限见 [BUILDING.org](BUILDING.org)。

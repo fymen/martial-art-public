@@ -12,38 +12,45 @@ jobs:
   publication:
     runs-on: ubuntu-24.04
     timeout-minutes: 40
-    env:
-      QT_QPA_PLATFORM: offscreen
-      CALIBRE_CONFIG_DIRECTORY: ${{ github.workspace }}/build/calibre
     steps:
-      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.3.1
         with:
           persist-credentials: false
-      - name: Install Linux build tools (including ctex)
+      - name: Verify pinned Nix installer
         run: |
-          sudo apt-get update
-          sudo apt-get install -y --no-install-recommends emacs-nox calibre \
-            texlive-xetex texlive-lang-chinese texlive-latex-extra texlive-fonts-recommended \
-            texlive-plain-generic lmodern \
-            fonts-texgyre poppler-utils imagemagick fontconfig python3-fonttools python3-pil \
-            libegl1 libopengl0 \
-            default-jre-headless
-      - name: Install pinned official Calibre, fonts and EPUBCheck
+          python3 - <<'PYTHON'
+          import hashlib, json, os, pathlib, subprocess
+          entry = json.loads(pathlib.Path('scripts/ci-assets.json').read_text())['nix-installer']
+          target = pathlib.Path(os.environ['RUNNER_TEMP']) / 'book-nix-install'
+          subprocess.run(['curl', '--fail', '--location', '--connect-timeout', '20',
+                          '--max-time', '60', '--retry', '1', entry['url'], '-o', str(target)], check=True)
+          if hashlib.sha256(target.read_bytes()).hexdigest() != entry['sha256']:
+              raise SystemExit('Nix installer checksum mismatch')
+          PYTHON
+      - name: Install Nix 2.35.6
+        uses: cachix/install-nix-action@3dc140bfc76c49fbd4dd958429132e3746bcb086 # v31
+        with:
+          install_url: file://${{ runner.temp }}/book-nix-install
+          extra_nix_config: |
+            experimental-features = nix-command flakes
+            connect-timeout = 20
+            stalled-download-timeout = 60
+            download-attempts = 2
+      - name: Install locked devenv CLI
         run: |
-          python3 scripts/install-ci-assets.py
-          echo "$PWD/build/tools/calibre" >> "$GITHUB_PATH"
-      - name: Record actual environment
-        run: |
-          mkdir -p build/quality
-          dpkg-query -W > build/quality/linux-packages.txt
-          emacs --version > build/quality/emacs.txt
-          xelatex --version > build/quality/xelatex.txt
-          calibre-debug --version > build/quality/calibre.txt
+          nixpkgs_url=$(sed -n 's/^    url: \(github:NixOS\/nixpkgs\/[0-9a-f]*\)$/\1/p' devenv.yaml)
+          test -n "$nixpkgs_url"
+          nix profile add "$nixpkgs_url#devenv"
+          devenv version
       - name: Build and validate book, EPUB and all cover proofs
         shell: bash
         run: |
           set -euo pipefail
-          make check 2>&1 | tee build/quality/build.log
+          mkdir -p build/quality
+          nix --version > build/quality/nix.txt
+          devenv version > build/quality/devenv.txt
+          devenv shell -- make check 2>&1 | tee build/quality/build.log
+          git diff --exit-code -- devenv.lock
       - name: Upload authorized books, proofs, licenses and quality reports
         if: ${{ always() }}
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
@@ -56,6 +63,7 @@ jobs:
             book.pdf
             不正经拳论.epub
             covers/**/*.pdf
+            covers/**/manifest.json
             phone.log
             book.log
             covers/**/*.log
