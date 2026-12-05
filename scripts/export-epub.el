@@ -7,6 +7,8 @@
   (file-name-directory
    (directory-file-name (file-name-directory load-file-name))))
 
+(load (expand-file-name "scripts/vector-illustrations.el" martial-epub-root) nil t)
+
 (defun martial-epub-prepare (_backend)
   "Adapt the expanded export copy, leaving the Org sources untouched."
   (org-export-expand-include-keyword)
