@@ -72,7 +72,7 @@ $(EPUB_FILE): epub.org phone.org book.org $(BOOK_INPUTS) $(EPUB_TOOLS) Makefile
 		--title '不正经拳论：内家拳研习心得' --authors '风茂' \
 		--comments 'Author-owned content: CC BY-NC-SA 4.0; third-party materials excluded; fonts: OFL-1.1' \
 		--cover "$$epub_build_dir/cover.png" --preserve-cover-aspect-ratio \
-		--allow-local-files-outside-root --output-profile tablet \
+		--output-profile tablet \
 		--epub-max-image-size 1200x1200 --extra-css epub.css \
 		--disable-font-rescaling --chapter '//h:h1' --chapter-mark pagebreak \
 		--level1-toc '//h:h1[not(ancestor::*[@id="footnotes"])]' \
@@ -85,10 +85,10 @@ $(PDF_FILES): %.pdf: %.org $(BOOK_INPUTS) Makefile
 	emacs --batch -Q \
 		--load scripts/vector-illustrations.el \
 		--eval "(require 'ox-latex)" \
-		--eval "(setq org-latex-remove-logfiles nil)" \
 		--eval "(add-to-list 'org-latex-classes '(\"ctexbook\" \"\\\\documentclass[UTF8]{ctexbook}\" (\"\\\\chapter{%s}\" . \"\\\\chapter*{%s}\") (\"\\\\section{%s}\" . \"\\\\section*{%s}\") (\"\\\\subsection{%s}\" . \"\\\\subsection*{%s}\") (\"\\\\subsubsection{%s}\" . \"\\\\subsubsection*{%s}\") (\"\\\\paragraph{%s}\" . \"\\\\paragraph{%s}\")))" \
-		--eval "(setq org-latex-pdf-process '(\"xelatex -interaction nonstopmode -halt-on-error -output-directory %o %f\" \"xelatex -interaction nonstopmode -halt-on-error -output-directory %o %f\"))" \
-		$< -f org-latex-export-to-pdf
+		$< -f org-latex-export-to-latex
+	xelatex -interaction=nonstopmode -halt-on-error -output-directory=. "$(@:.pdf=.tex)"
+	xelatex -interaction=nonstopmode -halt-on-error -output-directory=. "$(@:.pdf=.tex)"
 
 # The publication-cover artwork is specific to the A5 desktop edition.
 book.pdf: $(COVER_PDF)

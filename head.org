@@ -14,7 +14,7 @@
 #+LATEX_HEADER: \usepackage{xcolor}
 #+LATEX_HEADER: \usepackage{emptypage}
 # Allow extra inter-word stretch before overflowing narrow phone paragraphs.
-#+LATEX_HEADER: \emergencystretch=1em
+#+LATEX_HEADER: \emergencystretch=3em
 #+LATEX_HEADER: \setCJKmainfont[SlantedFont={Source Han Serif SC}]{Source Han Serif SC}
 #+LATEX_HEADER: \setCJKsansfont{Source Han Sans SC}
 

@@ -52,6 +52,9 @@ jobs:
             book.pdf
             不正经拳论.epub
             covers/**/*.pdf
+            phone.log
+            book.log
+            covers/**/*.log
             build/quality/
             LICENSE
             LICENSE-SCOPE.csv
