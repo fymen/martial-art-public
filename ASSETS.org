@@ -42,6 +42,17 @@
 | =content/img/wuji_feet.png= | 作者确认：既有 AI 插图 / 示意素材 | 可授予权利适用 CC BY-NC-SA 4.0；原始生成记录待补；不宣称为历史实拍 |
 | =content/img/wuji_feet.svg= | 作者确认：既有 AI 插图 / 示意素材 | 可授予权利适用 CC BY-NC-SA 4.0；原始生成记录待补；不宣称为历史实拍 |
 
+* README 阅读预览
+=docs/assets/cover-a5.png= 复用 =covers/book-publication-v1/preview.png= 的 A5 封面设计校样；不作新的封面创作。源稿见 =covers/book-publication-v1/cover-a5.tex=，凤凰图形来源及权利边界同 =content/img/phoenix-logo-refined.svg=。
+
+=docs/assets/inside-a5.png= 为 v1.0 发布资产 =buzhengjing-quanlun-v1.0-a5.pdf= 的 PDF 第 28 页（正文页码 12），内容为第一章“在身为轴”及“用心若镜”，仅渲染为预览图，不改动正文。该 PDF 的 SHA-256 为 =770a63bc292539517ecdd03ed49b57e45141cbbccb200f56fb446ffd55b51a67=，下载入口见 README。生成方式：
+
+#+begin_src sh
+pdftoppm -f 28 -l 28 -singlefile -scale-to 1400 -png buzhengjing-quanlun-v1.0-a5.pdf docs/assets/inside-a5
+#+end_src
+
+两张预览中作者可授予的内容适用 CC BY-NC-SA 4.0；封面品牌图形不授商标权或官方背书，排版字体保留原权利。README 简介依据 =frontmatter.org= 和七章正文整理；摘句逐字取自第一、二、六章，保留章名和来源链接。此次说明文案整理使用了 AI 辅助。
+
 * 三张网络原图恢复与 AI 替图撤回
 按用户在 v1.0 发布前的最新要求，恢复 typhoon-eye.png、horse2.jpg、horse3.jpg 的原字节与对应引用；这些网络图来源与许可未核，不宣称为作者原创或获得开放许可。原稿图题仅予保留，不据此编造作品归属或来源链接。
 此前生成的 typhoon-eye-ai.png、horse-body-ai.png、horse-motion-ai.png 已从当前源码和成书引用移除；provenance/ai-replacements-2026-12-05.json 保留生成后撤回的历史记录，并记录恢复原图的 SHA-256。其他既有 AI 图与古书图版分类不变。
