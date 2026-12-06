@@ -15,7 +15,7 @@ Emacs/Org、XeLaTeX/ctex 与所需宏包、Calibre 9.17.0 及其 Python/fontTool
 源下载连接限时 20 秒、单次限时 300 秒；Nix/CI 另设下载和工作总超时。公共 Nix 缓存只提供按哈希验证的依赖，不替代 lock，也不需要 Cachix 写 token。产物未承诺逐字节相同。
 
 =devenv shell= 清理继承环境，固定 C.UTF-8、UTC 和 SOURCE_DATE_EPOCH，使用 =build/runtime/= 内的 HOME、Emacs/Calibre/TeX 配置与缓存、临时目录。Fontconfig 仅枚举锁定中文字体、TeX Gyre 与 DejaVu，不加载系统或个人字体；环境预检也拒绝范围外字体。Emacs 使用 =--batch -Q=。
-可分别执行 =devenv shell -- make pdf=、=devenv shell -- make epub=、=devenv shell -- make covers=、=devenv shell -- make covers-flaps=。=make release= 复制已生成发布文件，产物不入源码 Git。输入更新后应从干净检出运行检查，或用 =devenv shell -- make -B check= 强制全量重建。
+可分别执行 =devenv shell -- make pdf=、=devenv shell -- make epub=、=devenv shell -- make covers=、=devenv shell -- make covers-flaps=。=make release RELEASE_VERSION=v1.1= 构建并暂存手机版 PDF、EPUB 和许可/校验文件到 =build/release/=，产物不入源码 Git；版本号须显式提供。A5 和封面仍可本地构建、运行质量检查。输入更新后应从干净检出运行检查，或用 =devenv shell -- make -B check= 强制全量重建。
 
 Windows 应启用 Git 符号链接支持；不能创建 =chapters/img= 链接时，将 =content/img= 复制到 =chapters/img= 后再构建。
 
@@ -31,6 +31,24 @@ OFL FAQ 1.11–1.16 区分真正嵌入和随文档打包字体；本项目对 EP
 首次公开为当前书稿和出版工具的新快照，以独立根提交开始，不携带原仓库历史、原 .git、私有报告、本机状态或凭据。原库、原远程及可见性不变。
 发布前复核逐文件 =LICENSE-SCOPE.csv=、=ASSETS.org=、引用路径和秘密扫描，执行构建并检查产物。对外分发 PDF/EPUB 时同时附上 LICENSE、LICENSE-SCOPE.csv、ASSETS.org 和 licenses 全部许可；记录源码 commit、构建环境及产物 SHA-256。用 =sha256sum= 为实际产物生成校验和，勿将源码验证当作成品验证。
 
+** 发布格式与上传白名单
+A5 PDF 已于 2026-12-06 从 v1.0 撤回；今后 release 只发布手机版 PDF 与 EPUB 两种成书格式，不上传 A5 PDF 或新增封面校样包。v1.0 原有许可包和封面校样包保留，均为历史记录，不重新打包。
+
+=make release RELEASE_VERSION=v1.1= 调用 =scripts/prepare-release.py=，每次重建专用 =build/release/= 暂存目录，使用明确的输入文件而非 PDF 通配符。目录仅含两种成书、许可 ZIP 与 =SHA256SUMS=，旧 A5 文件不会混入。许可 ZIP 包含许可文本、范围/素材声明和来源 commit；同时在 release 说明记录成功 CI 链接与锁定构建环境。先从待发布提交的干净检出运行 =make check=，再暂存、检查清单并上传下列明确路径（版本示例须同步替换）：
+
+#+begin_src sh
+devenv shell -- make check
+devenv shell -- make release RELEASE_VERSION=v1.1
+(cd build/release && sha256sum -c SHA256SUMS)
+gh release create v1.1 --target "$(git rev-parse HEAD)" --title '不正经拳论 v1.1' --notes-file /path/to/reviewed-release-notes.txt \
+  build/release/buzhengjing-quanlun-v1.1-phone.pdf \
+  build/release/buzhengjing-quanlun-v1.1.epub \
+  build/release/buzhengjing-quanlun-v1.1-licenses.zip \
+  build/release/SHA256SUMS
+#+end_src
+
+不用 =*.pdf=、根目录通配符或质量检查 artifact 整包作为 release 上传输入。既有版本撤回单一格式时只删除对应资产并同步说明/独立校验清单，不重建、重传其他成书，不删除 release/tag；历史许可包中的构建记录不改写。v1.0 本次资产与哈希核验见 [[provenance/a5-withdrawal-2026-12-06.json][撤回记录]]。
+
 * 已延期的资料补充
 古书图版的具体版本、扫描出处，以及现代引文版次页码和部分影音链接，依作者要求后补。本次保留署名并明确第三方例外，不将其冒认为作者原创。新版引用信息应据实际使用版本补齐。
 
@@ -38,6 +56,8 @@ OFL FAQ 1.11–1.16 区分真正嵌入和随文档打包字体；本项目对 EP
 =make check-sources= 检查许可/素材清单和 Org 本地及内部引用；=make check-env= 拒绝缺失 ctex、工具或字体静默回退。=make check= 构建两版 PDF、EPUB、正封/封底/书脊/展开图及双勒口，随后检查最终日志、所有 PDF 页面规格/字体嵌入/可提取正文、EPUB 资源和字体许可，再运行完整 EPUBCheck（警告也失败）。devenv 自动提供 EPUBCheck 5.4.0，缺失或错误明确失败。
 
 [[.github/workflows/book-quality.yml][GitHub Actions]] 在 Ubuntu 24.04 上安装固定 Nix 2.35.6、devenv 2.4.0，并运行完全相同的 =devenv shell -- make check=。Actions 使用已核实的完整提交；资源来源和哈希见 [[scripts/ci-assets.json][依赖清单]]，全部输入见 =devenv.lock=。=build/quality/environment.json= 记录实际 Emacs、Org、TeX、Calibre 及其 Python/fontTools/Pillow/Qt、Java 版本及字体匹配结果。
+
+CI 同时执行发布暂存与校验，单独保存仅含手机 PDF、EPUB、许可及校验清单的 =reader-release-*= artifact。原 =book-quality-*= artifact 中的 A5/封面是质量校样，不用于 release 上传。
 
 工作流仅 contents:read，无发布凭据、无自动 release，不用 pull_request_target。成功或失败时保留 7 天的 PDF/EPUB/封面、许可和质量报告 artifact，不上传私有材料或下载的字体/工具包。报告在 =build/quality/=；命令失败、缺字、未定义引用和大于 1pt 的溢出失败，微量溢出与现有 CJK 斜体替代明确记录，未知字体替代失败。页数只检查非空，尺寸逐页验证，不固定正文页数。
 

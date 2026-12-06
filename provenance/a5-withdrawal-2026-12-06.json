@@ -1,0 +1,145 @@
+{
+  "verified_at_utc": "2026-12-06T00:35:03.821004+00:00",
+  "release_url": "https://github.com/fymen/martial-art-public/releases/tag/v1.0",
+  "release_id": 470369246,
+  "tag_name": "v1.0",
+  "tag_ref_before_and_after": {
+    "sha": "744952039f304baea5a5fe95cf16305348f56d67",
+    "type": "commit",
+    "url": "https://api.github.com/repos/fymen/martial-art-public/git/commits/744952039f304baea5a5fe95cf16305348f56d67"
+  },
+  "source_commit": "744952039f304baea5a5fe95cf16305348f56d67",
+  "assets_before": [
+    {
+      "id": 836918125,
+      "name": "buzhengjing-quanlun-v1.0-a5.pdf",
+      "label": "不正经拳论 v1.0｜A5电脑版 PDF（195页，148×210 mm）",
+      "size": 12032659,
+      "digest": "sha256:770a63bc292539517ecdd03ed49b57e45141cbbccb200f56fb446ffd55b51a67",
+      "browser_download_url": "https://github.com/fymen/martial-art-public/releases/download/v1.0/buzhengjing-quanlun-v1.0-a5.pdf",
+      "created_at": "2026-12-05T14:06:02Z",
+      "updated_at": "2026-12-05T14:07:29Z"
+    },
+    {
+      "id": 836917288,
+      "name": "buzhengjing-quanlun-v1.0-cover-proofs.zip",
+      "label": "v1.0 全套封面设计校样（非印厂最终刀模）",
+      "size": 1093129,
+      "digest": "sha256:621c97ecdd0af622bee8c1493d1b35768af85dee2fab5a3920dfe756552dc1ac",
+      "browser_download_url": "https://github.com/fymen/martial-art-public/releases/download/v1.0/buzhengjing-quanlun-v1.0-cover-proofs.zip",
+      "created_at": "2026-12-05T14:05:57Z",
+      "updated_at": "2026-12-05T14:07:29Z"
+    },
+    {
+      "id": 836917237,
+      "name": "buzhengjing-quanlun-v1.0-licenses.zip",
+      "label": "v1.0 许可与构建信息（含来源commit与成功CI记录）",
+      "size": 19388,
+      "digest": "sha256:013df46a76b1f2765e6cfa23d8011712f16f50c869221751ae6e312915723ea8",
+      "browser_download_url": "https://github.com/fymen/martial-art-public/releases/download/v1.0/buzhengjing-quanlun-v1.0-licenses.zip",
+      "created_at": "2026-12-05T14:05:55Z",
+      "updated_at": "2026-12-05T14:07:30Z"
+    },
+    {
+      "id": 836917431,
+      "name": "buzhengjing-quanlun-v1.0-phone.pdf",
+      "label": "不正经拳论 v1.0｜手机版 PDF（271页，90×160 mm）",
+      "size": 12551151,
+      "digest": "sha256:61a1ebcb2d40820e3e107a17def7b789041f4b6549bd1f576af05a0a038d3c79",
+      "browser_download_url": "https://github.com/fymen/martial-art-public/releases/download/v1.0/buzhengjing-quanlun-v1.0-phone.pdf",
+      "created_at": "2026-12-05T14:05:59Z",
+      "updated_at": "2026-12-05T14:07:31Z"
+    },
+    {
+      "id": 836918320,
+      "name": "buzhengjing-quanlun-v1.0.epub",
+      "label": "不正经拳论.epub｜v1.0",
+      "size": 9643606,
+      "digest": "sha256:6fa0a7777c021f15a0f95a8398acaebcd656d703c393e984a6c79e8931a18a23",
+      "browser_download_url": "https://github.com/fymen/martial-art-public/releases/download/v1.0/buzhengjing-quanlun-v1.0.epub",
+      "created_at": "2026-12-05T14:06:05Z",
+      "updated_at": "2026-12-05T14:07:32Z"
+    },
+    {
+      "id": 836917173,
+      "name": "SHA256SUMS",
+      "label": "SHA-256 校验清单",
+      "size": 507,
+      "digest": "sha256:5a5a0784e895dcdfe3db3132d4faf6d7ca8142bcf025d8a8e4981829a3fb2538",
+      "browser_download_url": "https://github.com/fymen/martial-art-public/releases/download/v1.0/SHA256SUMS",
+      "created_at": "2026-12-05T14:05:54Z",
+      "updated_at": "2026-12-05T14:07:33Z"
+    }
+  ],
+  "assets_after": [
+    {
+      "id": 836917288,
+      "name": "buzhengjing-quanlun-v1.0-cover-proofs.zip",
+      "label": "v1.0 全套封面设计校样（非印厂最终刀模）",
+      "size": 1093129,
+      "digest": "sha256:621c97ecdd0af622bee8c1493d1b35768af85dee2fab5a3920dfe756552dc1ac",
+      "browser_download_url": "https://github.com/fymen/martial-art-public/releases/download/v1.0/buzhengjing-quanlun-v1.0-cover-proofs.zip",
+      "created_at": "2026-12-05T14:05:57Z",
+      "updated_at": "2026-12-05T14:07:29Z"
+    },
+    {
+      "id": 836917237,
+      "name": "buzhengjing-quanlun-v1.0-licenses.zip",
+      "label": "v1.0 许可与构建信息（含来源commit与成功CI记录）",
+      "size": 19388,
+      "digest": "sha256:013df46a76b1f2765e6cfa23d8011712f16f50c869221751ae6e312915723ea8",
+      "browser_download_url": "https://github.com/fymen/martial-art-public/releases/download/v1.0/buzhengjing-quanlun-v1.0-licenses.zip",
+      "created_at": "2026-12-05T14:05:55Z",
+      "updated_at": "2026-12-05T14:07:30Z"
+    },
+    {
+      "id": 836917431,
+      "name": "buzhengjing-quanlun-v1.0-phone.pdf",
+      "label": "不正经拳论 v1.0｜手机版 PDF（271页，90×160 mm）",
+      "size": 12551151,
+      "digest": "sha256:61a1ebcb2d40820e3e107a17def7b789041f4b6549bd1f576af05a0a038d3c79",
+      "browser_download_url": "https://github.com/fymen/martial-art-public/releases/download/v1.0/buzhengjing-quanlun-v1.0-phone.pdf",
+      "created_at": "2026-12-05T14:05:59Z",
+      "updated_at": "2026-12-05T14:07:31Z"
+    },
+    {
+      "id": 836918320,
+      "name": "buzhengjing-quanlun-v1.0.epub",
+      "label": "不正经拳论.epub｜v1.0",
+      "size": 9643606,
+      "digest": "sha256:6fa0a7777c021f15a0f95a8398acaebcd656d703c393e984a6c79e8931a18a23",
+      "browser_download_url": "https://github.com/fymen/martial-art-public/releases/download/v1.0/buzhengjing-quanlun-v1.0.epub",
+      "created_at": "2026-12-05T14:06:05Z",
+      "updated_at": "2026-12-05T14:07:32Z"
+    },
+    {
+      "id": 838839873,
+      "name": "SHA256SUMS",
+      "label": "SHA-256 校验清单",
+      "size": 409,
+      "digest": "sha256:9abcac039369620fbf6babedd3ee5d6ec7c585c608b9d14ed4ecad0ac6f65807",
+      "browser_download_url": "https://github.com/fymen/martial-art-public/releases/download/v1.0/SHA256SUMS",
+      "created_at": "2026-12-06T00:33:03Z",
+      "updated_at": "2026-12-06T00:33:03Z"
+    }
+  ],
+  "sha256sums_before": "770a63bc292539517ecdd03ed49b57e45141cbbccb200f56fb446ffd55b51a67  buzhengjing-quanlun-v1.0-a5.pdf\n621c97ecdd0af622bee8c1493d1b35768af85dee2fab5a3920dfe756552dc1ac  buzhengjing-quanlun-v1.0-cover-proofs.zip\n013df46a76b1f2765e6cfa23d8011712f16f50c869221751ae6e312915723ea8  buzhengjing-quanlun-v1.0-licenses.zip\n61a1ebcb2d40820e3e107a17def7b789041f4b6549bd1f576af05a0a038d3c79  buzhengjing-quanlun-v1.0-phone.pdf\n6fa0a7777c021f15a0f95a8398acaebcd656d703c393e984a6c79e8931a18a23  buzhengjing-quanlun-v1.0.epub\n",
+  "sha256sums_after": "621c97ecdd0af622bee8c1493d1b35768af85dee2fab5a3920dfe756552dc1ac  buzhengjing-quanlun-v1.0-cover-proofs.zip\n013df46a76b1f2765e6cfa23d8011712f16f50c869221751ae6e312915723ea8  buzhengjing-quanlun-v1.0-licenses.zip\n61a1ebcb2d40820e3e107a17def7b789041f4b6549bd1f576af05a0a038d3c79  buzhengjing-quanlun-v1.0-phone.pdf\n6fa0a7777c021f15a0f95a8398acaebcd656d703c393e984a6c79e8931a18a23  buzhengjing-quanlun-v1.0.epub\n",
+  "release_body_before": "《不正经拳论》首个正式版本 **v1.0**。\n\n- **手机版 PDF**：90×160 mm，271 页；**A5／电脑版 PDF**：148×210 mm，195 页；另附 **EPUB**。\n- 本版已恢复原稿三张网络图片，并取消“练用不二”前后的显式强制换页。\n- 作者依法有权许可的内容采用 **CC BY-NC-SA 4.0**，构建代码采用 **Apache-2.0**；并非对所有材料统一授权。引文、字体、平台元素、古书底图等第三方材料保留各自权利。恢复的三张网络图来源与许可待核，**不纳入作者许可**；公有领域底图不新创设版权，AI 输出也不保证拥有独立版权。具体范围见许可附件中的 `LICENSE`、`LICENSE-SCOPE.csv`、`ASSETS.org` 与 `licenses/`。\n- 许可附件同时提供来源提交、锁定构建环境和产物 SHA-256；下载后可用 `SHA256SUMS` 校验成书与附件。封面独立 ZIP 为**设计校样**，纸张、装订、书脊、出血及刀模仍需与印厂确认。\n\n来源提交：[`744952039f304baea5a5fe95cf16305348f56d67`](https://github.com/fymen/martial-art-public/commit/744952039f304baea5a5fe95cf16305348f56d67)。\n\n[完整构建与质量检查（GitHub Actions #11）](https://github.com/fymen/martial-art-public/actions/runs/47526389877) 已通过：两版 PDF、全部封面、EPUB 资源及字体许可、EPUBCheck（0 错误／0 警告）；Node.js 20 弃用／强制 Node.js 24 警告已消除。详细质量报告和日志通过该运行的 artifact 查阅，不作为读者主资产重复打包。\n\n下载资产采用含版本与格式的 ASCII 文件名，并附中文显示标签。校验时请保留下载文件名，与 SHA256SUMS 对照。\n",
+  "release_body_after": "《不正经拳论》首个正式版本 **v1.0**。\n\n- **手机版 PDF**：90×160 mm，271 页；另附 **EPUB**。\n- 2026-12-06：已撤回 A5／电脑版 PDF；此后 release 仅发布手机版 PDF 与 EPUB 两种成书格式。现有手机版 PDF 与 EPUB 的文件内容、资产 ID 和下载地址保持不变。\n- 本版已恢复原稿三张网络图片，并取消“练用不二”前后的显式强制换页。\n- 作者依法有权许可的内容采用 **CC BY-NC-SA 4.0**，构建代码采用 **Apache-2.0**；并非对所有材料统一授权。引文、字体、平台元素、古书底图等第三方材料保留各自权利。恢复的三张网络图来源与许可待核，**不纳入作者许可**；公有领域底图不新创设版权，AI 输出也不保证拥有独立版权。具体范围见许可附件中的 `LICENSE`、`LICENSE-SCOPE.csv`、`ASSETS.org` 与 `licenses/`。\n- 许可附件同时提供来源提交、锁定构建环境和产物 SHA-256；下载后可用 `SHA256SUMS` 校验现有成书与附件；许可附件中的原始构建记录保留为历史，当前可下载资产以本页及独立 `SHA256SUMS` 为准。封面独立 ZIP 为**设计校样**，纸张、装订、书脊、出血及刀模仍需与印厂确认。\n\n来源提交：[`744952039f304baea5a5fe95cf16305348f56d67`](https://github.com/fymen/martial-art-public/commit/744952039f304baea5a5fe95cf16305348f56d67)。\n\n[完整构建与质量检查（GitHub Actions #11）](https://github.com/fymen/martial-art-public/actions/runs/47526389877) 当时已通过（历史构建记录，A5 现已撤回）：两版 PDF、全部封面、EPUB 资源及字体许可、EPUBCheck（0 错误／0 警告）；Node.js 20 弃用／强制 Node.js 24 警告已消除。详细质量报告和日志通过该运行的 artifact 查阅，不作为读者主资产重复打包。\n\n下载资产采用含版本与格式的 ASCII 文件名，并附中文显示标签。校验时请保留下载文件名，与 SHA256SUMS 对照。\n",
+  "verification": {
+    "all_original_assets_downloaded_and_sha256_verified": true,
+    "all_retained_non_checksum_assets_downloaded_again_and_byte_compared": true,
+    "retained_ids_urls_labels_sizes_digests_created_updated_unchanged": true,
+    "release_id_tag_and_published_at_unchanged": true,
+    "only_a5_line_removed_from_checksum_contents": true,
+    "deleted_a5_asset_api_returns_404": true
+  },
+  "notes": [
+    "A5 asset 836918125 deleted; release and tag retained.",
+    "SHA256SUMS alone replaced to remove the A5 line; its new asset ID is expected.",
+    "Phone PDF, EPUB, licenses ZIP and cover proofs ZIP were not reuploaded or rebuilt.",
+    "Existing license ZIP preserves historical build records; release notes identify the standalone SHA256SUMS as current.",
+    "Repository branch docs/reader-friendly-readme was clean and its PR #1 already merged; new branch starts at origin/main da51f8f."
+  ]
+}

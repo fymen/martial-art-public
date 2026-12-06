@@ -89,3 +89,6 @@ scripts/export-epub.el,Apache-2.0,Author-owned build/template/config code; third
 scripts/prepare-epub.py,Apache-2.0,Author-owned build/template/config code; third-party dependencies excluded
 scripts/render-vector-illustration.py,Apache-2.0,Author-owned build/template/config code; third-party dependencies excluded
 scripts/vector-illustrations.el,Apache-2.0,Author-owned build/template/config code; third-party dependencies excluded
+provenance/a5-withdrawal-2026-12-06.json,CC-BY-NC-SA-4.0,Release withdrawal factual evidence; no book binaries included
+scripts/prepare-release.py,Apache-2.0,Author-owned release staging code
+scripts/test-prepare-release.py,Apache-2.0,Author-owned release boundary checks
