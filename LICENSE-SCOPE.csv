@@ -10,6 +10,8 @@ Makefile,Apache-2.0,Author-owned build/template/config code; third-party depende
 README.md,CC-BY-NC-SA-4.0,Only author-owned content; third-party quotations excluded
 docs/assets/cover-a5.png,CC-BY-NC-SA-4.0,Existing A5 cover preview; author-owned artwork only; fonts and brand rights excluded
 docs/assets/inside-a5.png,CC-BY-NC-SA-4.0,Rendered v1.0 A5 body page 12; author-owned text only; font rights retained
+docs/assets/cover-phone.png,CC-BY-NC-SA-4.0,Rendered released v1.0 phone PDF page 1; author-owned artwork and text only; font rights retained
+docs/assets/inside-phone.png,CC-BY-NC-SA-4.0,Rendered released v1.0 phone PDF page 26 (body page 13); author-owned text only; font rights retained
 VALIDATION.org,CC-BY-NC-SA-4.0,Only author-owned content; third-party quotations excluded
 backmatter.org,CC-BY-NC-SA-4.0,Only author-owned content; third-party quotations excluded
 book.org,Mixed by purpose,Layout code Apache-2.0; author-owned cover text CC-BY-NC-SA-4.0; third-party exceptions ASSETS.org
