@@ -1,6 +1,7 @@
 path,license_or_scope,notes
 .github/workflows/book-quality.yml,Apache-2.0,Author-owned quality/build code and configuration; external tools/fonts excluded
 .gitignore,Apache-2.0,Author-owned build/template/config code; third-party dependencies excluded
+AGENTS.md,Apache-2.0,Author-owned project agent routing and configuration
 ASSETS.org,CC-BY-NC-SA-4.0,Only author-owned content; third-party quotations excluded
 BUILDING.org,CC-BY-NC-SA-4.0,Only author-owned content; third-party quotations excluded
 CONTRIBUTING.org,CC-BY-NC-SA-4.0,Only author-owned content; third-party quotations excluded
@@ -91,6 +92,7 @@ scripts/export-epub.el,Apache-2.0,Author-owned build/template/config code; third
 scripts/prepare-epub.py,Apache-2.0,Author-owned build/template/config code; third-party dependencies excluded
 scripts/render-vector-illustration.py,Apache-2.0,Author-owned build/template/config code; third-party dependencies excluded
 scripts/vector-illustrations.el,Apache-2.0,Author-owned build/template/config code; third-party dependencies excluded
+skills/martial-art-release-display/SKILL.md,CC-BY-NC-SA-4.0,Author-owned project publication and display workflow instructions; third-party references excluded
 provenance/a5-withdrawal-2026-12-06.json,CC-BY-NC-SA-4.0,Release withdrawal factual evidence; no book binaries included
 scripts/prepare-release.py,Apache-2.0,Author-owned release staging code
 scripts/test-prepare-release.py,Apache-2.0,Author-owned release boundary checks
