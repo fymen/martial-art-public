@@ -1,7 +1,7 @@
 # 不正经拳论
 
 <p align="center">
-  <img src="docs/assets/cover-a5.png" alt="《不正经拳论》A5 封面：暖白底、墨色书名与红色凤凰，风茂著" width="220">
+  <img src="docs/assets/cover-phone.png" alt="《不正经拳论》手机版封面：白底、墨色书名与红色凤凰，风茂著" width="220">
 </p>
 
 <p align="center"><strong>内家拳研习心得 · 风茂 著</strong></p>
@@ -17,10 +17,9 @@
 | 版本 | 适合怎样读 |
 | --- | --- |
 | [手机版](https://github.com/fymen/martial-art-public/releases/download/v1.0/buzhengjing-quanlun-v1.0-phone.pdf) | PDF，竖屏随手读；90 × 160 mm，固定版式。 |
-| [A5&nbsp;PDF](https://github.com/fymen/martial-art-public/releases/download/v1.0/buzhengjing-quanlun-v1.0-a5.pdf) | 电脑或平板细读；148 × 210 mm，也便于按 A5 尺寸打印。 |
 | [EPUB](https://github.com/fymen/martial-art-public/releases/download/v1.0/buzhengjing-quanlun-v1.0.epub) | 电子书阅读器或阅读 App；按屏幕重排，可调整字号。 |
 
-以上均为 **v1.0 发布版**。完整文件、校验和与许可包见 [Releases](https://github.com/fymen/martial-art-public/releases/tag/v1.0)；分发成书时请一并保留其中的许可与素材声明。
+以上均为 **v1.0 发布版**，提供手机版 PDF 与 EPUB 两种成书格式。完整文件、校验和与许可包见 [Releases](https://github.com/fymen/martial-art-public/releases/tag/v1.0)；分发成书时请一并保留其中的许可与素材声明。
 
 ## 这本书聊什么
 
@@ -55,28 +54,26 @@
 ## 看一页内文
 
 <p align="center">
-  <a href="docs/assets/inside-a5.png"><img src="docs/assets/inside-a5.png" alt="A5 版正文第 12 页：在身为轴与用心若镜，展示正文、标题和页眉排版" width="460"></a>
+  <a href="docs/assets/inside-phone.png"><img src="docs/assets/inside-phone.png" alt="手机版正文第 13 页：在身为轴，展示标题、正文和页码排版" width="360"></a>
 </p>
 
-第一章《形意拳》正文第 12 页；点击图片可看大图。预览取自 A5 PDF，手机 PDF 与 EPUB 的排版另有适配。
+第一章《形意拳》“在身为轴”，正文页码 13；点击图片可看大图。页首封面与此内页均取自已发布的 v1.0 手机版 PDF（分别为 PDF 第 1、26 页）；EPUB 会按阅读器屏幕重排。
 
 ## 源码与构建
 
 这里也保存书稿、插图与出版工具，方便勘误和自行构建。
 
 - [main.org](main.org) 串起 [chapters/](chapters/) 下的七章；[frontmatter.org](frontmatter.org) 与 [backmatter.org](backmatter.org) 包含序言、导读和附页。
-- [book.org](book.org)、[phone.org](phone.org)、[epub.org](epub.org) 分别为 A5 PDF、手机 PDF 和 EPUB 入口；[head.org](head.org) 为公共排版设置。
+- [phone.org](phone.org)、[epub.org](epub.org) 为手机 PDF 和 EPUB 入口；[head.org](head.org) 为公共排版设置。
 - [content/img/](content/img/)、[covers/](covers/)、[scripts/](scripts/) 保存插图、封面设计与构建工具。
 
 GNU/Linux x86_64 下，安装 Nix 与固定的 devenv 2.4.0 后运行：
 
 ```sh
-devenv shell -- make check   # 构建两版 PDF、EPUB、全部封面并检查
+devenv shell -- make check   # 构建并检查全部产物
 ```
 
 安装步骤、分别构建各格式的方法、发布流程及检查局限见 **[BUILDING.org](BUILDING.org)**。[CI](.github/workflows/book-quality.yml) 在 push／PR 和手动触发时使用同一套锁定工具链，检查字体、引用、版面与 EPUB 规范，并保存质量报告。
-
-封面仍为设计校样；正式印刷前须确认纸张、装订、出血与刀模。
 
 ## 贡献与许可
 

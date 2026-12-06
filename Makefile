@@ -1,9 +1,9 @@
-# 默认构建两个 PDF 和 EPUB；发布版按需生成。
+# 默认构建两个 PDF 和 EPUB；release 仅暂存手机 PDF 与 EPUB。
 .DEFAULT_GOAL := all
 
 PDF_FILES := phone.pdf book.pdf
 EPUB_FILE := 不正经拳论.epub
-RELEASE_PDFS := 不正经拳论-手机版.pdf 不正经拳论-电脑版.pdf
+RELEASE_VERSION ?=
 
 # 三个入口共享这些正文、排版和插图。
 # 采用目录级依赖：章节、公共排版及共享图片更新均会触发重建。
@@ -32,6 +32,7 @@ check: check-sources check-env pdf epub covers covers-flaps
 	calibre-debug -e scripts/check-book.py -- --artifacts
 	$(PYTHON) scripts/check-epub.py
 check-sources:
+	$(PYTHON) scripts/test-prepare-release.py
 	calibre-debug -e scripts/check-book.py -- --sources
 check-env:
 	calibre-debug -e scripts/check-book.py -- --environment
@@ -93,13 +94,8 @@ $(PDF_FILES): %.pdf: %.org $(BOOK_INPUTS) Makefile
 # The publication-cover artwork is specific to the A5 desktop edition.
 book.pdf: $(COVER_PDF)
 
-# 保留构建产物，发布版只在对应 PDF 更新后复制。
-不正经拳论-手机版.pdf: phone.pdf
-	cp "$<" "$@"
-
-不正经拳论-电脑版.pdf: book.pdf
-	cp "$<" "$@"
-
-release: $(RELEASE_PDFS) $(EPUB_FILE)
+# A5 和封面保留本地/质量检查构建，不进入发布暂存目录。
+release: phone.pdf $(EPUB_FILE)
+	$(PYTHON) scripts/prepare-release.py --version "$(RELEASE_VERSION)"
 clean:
 	rm -f *.tex *.aux *.log *.out *.toc *.pdf *~

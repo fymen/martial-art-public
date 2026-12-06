@@ -51,6 +51,17 @@ jobs:
           devenv version > build/quality/devenv.txt
           devenv shell -- make check 2>&1 | tee build/quality/build.log
           git diff --exit-code -- devenv.lock
+      - name: Stage supported reader editions and verify checksums
+        run: |
+          devenv shell -- make release RELEASE_VERSION=v0.0.0-ci
+          (cd build/release && sha256sum -c SHA256SUMS)
+      - name: Upload reader release staging files (phone PDF and EPUB only)
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: reader-release-${{ github.sha }}
+          retention-days: 7
+          if-no-files-found: error
+          path: build/release/
       - name: Upload authorized books, proofs, licenses and quality reports
         if: ${{ always() }}
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
