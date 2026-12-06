@@ -43,15 +43,32 @@
 | =content/img/wuji_feet.svg= | 作者确认：既有 AI 插图 / 示意素材 | 可授予权利适用 CC BY-NC-SA 4.0；原始生成记录待补；不宣称为历史实拍 |
 
 * README 阅读预览
-=docs/assets/cover-a5.png= 复用 =covers/book-publication-v1/preview.png= 的 A5 封面设计校样；不作新的封面创作。源稿见 =covers/book-publication-v1/cover-a5.tex=，凤凰图形来源及权利边界同 =content/img/phoenix-logo-refined.svg=。
+** 当前手机版预览
+=docs/assets/cover-phone.png= 和 =docs/assets/inside-phone.png= 分别渲染自已发布 v1.0 手机 PDF 的第 1、26 页；内页为第一章“在身为轴”，正文页码 13。二图直接来自远端发布文件，不使用本地重建 PDF，不修改原页内容，也不作新的封面创作。
 
-=docs/assets/inside-a5.png= 为 v1.0 发布资产 =buzhengjing-quanlun-v1.0-a5.pdf= 的 PDF 第 28 页（正文页码 12），内容为第一章“在身为轴”及“用心若镜”，仅渲染为预览图，不改动正文。该 PDF 的 SHA-256 为 =770a63bc292539517ecdd03ed49b57e45141cbbccb200f56fb446ffd55b51a67=，下载入口见 README。生成方式：
+来源：[[https://github.com/fymen/martial-art-public/releases/download/v1.0/buzhengjing-quanlun-v1.0-phone.pdf][v1.0 手机版 PDF]]，资产 ID =836917431=，SHA-256 =61a1ebcb2d40820e3e107a17def7b789041f4b6549bd1f576af05a0a038d3c79=。下载、核对该哈希后，在仓库根目录渲染（长边分别为 1100、1600 像素）：
+
+#+begin_src sh
+gh release download v1.0 --pattern buzhengjing-quanlun-v1.0-phone.pdf --dir build/readme-source
+sha256sum build/readme-source/buzhengjing-quanlun-v1.0-phone.pdf
+pdftoppm -f 1 -l 1 -singlefile -scale-to 1100 -png build/readme-source/buzhengjing-quanlun-v1.0-phone.pdf docs/assets/cover-phone
+pdftoppm -f 26 -l 26 -singlefile -scale-to 1600 -png build/readme-source/buzhengjing-quanlun-v1.0-phone.pdf docs/assets/inside-phone
+#+end_src
+
+二图中作者可授予的文字和图形适用 CC BY-NC-SA 4.0；封面凤凰图形的来源及权利边界同 =content/img/phoenix-logo-refined.svg=，不授商标权或官方背书，排版字体保留原权利。PDF 和 EPUB 的原发布资产不因渲染预览而重建或替换。
+
+** 保留的历史文件（README 不再引用）
+=docs/assets/cover-a5.png= 为旧 A5 封面设计校样，复用当时的 =covers/book-publication-v1/preview.png=；不作新的封面创作。源稿仍在 =covers/book-publication-v1/cover-a5.tex=，凤凰图形来源及权利边界同 =content/img/phoenix-logo-refined.svg=。
+
+=docs/assets/inside-a5.png= 为原 v1.0 A5 发布资产 =buzhengjing-quanlun-v1.0-a5.pdf=（原资产 ID =836918125=）的 PDF 第 28 页（正文页码 12），内容为第一章“在身为轴”及“用心若镜”。原 PDF 的 SHA-256 为 =770a63bc292539517ecdd03ed49b57e45141cbbccb200f56fb446ffd55b51a67=。该发布资产已撤回，无当前下载入口；旧图仅作为历史文件保留，不代表当前阅读版本。原生成命令仅为历史记录：
 
 #+begin_src sh
 pdftoppm -f 28 -l 28 -singlefile -scale-to 1400 -png buzhengjing-quanlun-v1.0-a5.pdf docs/assets/inside-a5
 #+end_src
 
-两张预览中作者可授予的内容适用 CC BY-NC-SA 4.0；封面品牌图形不授商标权或官方背书，排版字体保留原权利。README 简介依据 =frontmatter.org= 和七章正文整理；摘句逐字取自第一、二、六章，保留章名和来源链接。此次说明文案整理使用了 AI 辅助。
+历史两图中作者可授予的内容适用 CC BY-NC-SA 4.0；封面品牌图形不授商标权或官方背书，排版字体保留原权利。
+
+README 简介依据 =frontmatter.org= 和七章正文整理；摘句逐字取自第一、二、六章，保留章名和来源链接。说明文案整理及本次预览清单更新使用了 AI 辅助。
 
 * 三张网络原图恢复与 AI 替图撤回
 按用户在 v1.0 发布前的最新要求，恢复 typhoon-eye.png、horse2.jpg、horse3.jpg 的原字节与对应引用；这些网络图来源与许可未核，不宣称为作者原创或获得开放许可。原稿图题仅予保留，不据此编造作品归属或来源链接。

@@ -72,3 +72,5 @@ chapters/01-xingyi.org 原第 1317、1318、1339、1340 行的四条显式 newpa
 按补充要求移除 README 中全部 A5 相关文字与预览引用，改用已发布 v1.0 手机 PDF 的真实封面和内页。=docs/assets/cover-phone.png= 由 PDF 第 1 页渲染，=inside-phone.png= 由 PDF 第 26 页（正文页码 13，“在身为轴”）渲染；使用 Poppler =pdftoppm -singlefile -png=，长边分别为 1100、1600 像素，无内容编辑。来源为远端手机资产 =836917431=，SHA-256 =61a1ebcb2d40820e3e107a17def7b789041f4b6549bd1f576af05a0a038d3c79=，不是本地重建的 PDF。图片与图注已核对。
 
 追加修改前 PR #2 为 OPEN，默认分支 main 仍为 =da51f8f97b373daca2c9408432e53ac8b8373949=；首页旧展示源于 PR 未合并，非另有发布入口。保留 README 中手机 PDF/EPUB 原下载地址、全部既有远端资产、旧预览文件与本地排版源码，仅改变展示引用并添加当前版本预览。
+
+独立审查后同步 =ASSETS.org= 的预览清单：补齐当前手机两图的发布来源、资产 ID/哈希、页码、完整渲染命令与许可边界；旧 A5 两图改列为 README 不再引用的历史文件，明确原 PDF 已撤回且无当前下载入口。README 的 30 项本地链接/图片引用有效；GitHub 精确提交的 320px、390px 手机视口中图片加载正常，整页无横向溢出。
